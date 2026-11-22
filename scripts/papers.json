@@ -1,206 +1,206 @@
 {
-  "week": "2026-W46",
-  "dateRange": "2026-11-08 to 2026-11-14",
+  "week": "2026-W47",
+  "dateRange": "2026-11-15 to 2026-11-21",
   "papers": [
     {
-      "title": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models",
-      "url": "https://huggingface.co/papers/2611.15777",
-      "likes": 136,
-      "date": "2026-11-15",
-      "abstract": "System One modelspromise fast, general-purpose decision-making without lengthytoken generation. However, understanding theircapability spectrumanddecision reliabilityrequires more than aggregate performance on current benchmarks. Existing evaluations often provide limited insight into the breadth of model capabilities and the reliability of their decisions. We introduceSO-Arena, a benchmark characterizing thecapability spectrumanddecision reliabilityofSystem One modelsacross 11 domains and five capability families. For thecapability spectrum,SO-Arenaoffersevidence-grounded evaluationthrough reliable sources andmanual verificationofreference labelsagainstmodel-visible inputs;fine-grained capability assessmentthroughdomain-specific difficulty criteria; andrealistic interactive evaluation, where models iteratively execute actions insandboxes.Reasoning-intensive tasksfurther enablesystem one-two comparison. Beyond accuracy,SO-Arenaassessesdecision reliabilitythrough two complementary measures:decision stabilityundercontrolled option-set changesandmissing-answer recognitionwhen no valid option is available. Evaluations across 21 models reveal that the benefits ofscalingand additionalreasoningvary substantially across domains. More importantly, strong overall performance does not necessarily imply reliable decision-making: the best-performing System One model ranks only seventh in reliability. Together, these findings highlight the need to characterizecapability spectrumanddecision reliabilityas complementary dimensions, providing a systematic view of the strengths and limitations ofSystem One models.",
-      "published_date": "Nov 11",
-      "github_url": "https://github.com/holdrain/SO-Arena",
+      "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
+      "url": "https://huggingface.co/papers/2611.22115",
+      "likes": 167,
+      "date": "2026-11-22",
+      "abstract": "WepresentXing4,aseriesoflargelanguagemodelsthatextendstheTeleChatlineagethroughcoordinatedadvancesinmodelarchitectureandtraininginfrastructureonAscend.Thisreportdescribesthedesignprinciplesandsystemsengineeringbehindtheseries,spanningarchitectureselection,large-scalepretraining,andreasoningandagenticpost-training.Westudyhowsparseactivation,attentiondesign,modeldepthandwidth,andspeculativedecodingbalancemodelcapacitywithcomputation,memoryaccess,andexecutionoverhead.OurpretraininginfrastructurebuildsonMindSporeHyperParallel,combiningtopology-awarehybridsharding,efficientdistributedoptimizerexecution,andcoordinatedmanagementoflong-sequenceworkloadsandactivationmemory.CPUaffinityandcoreisolationfurtherreducehostschedulinginterference.Together,thesemechanismssupportthepretrainingofa285B-parametermodelon8,192Ascend910Ccards,providingaconcretesettingforthearchitecturalandsystemsstudies.Forpost-training,weintroduceTeleGym,aunifiedagentexecutionplatformthatconnectsexecution,evaluation,andtrajectoryconstructiontopolicyoptimization.Disaggregatedasynchronousexecution,boundedoversampling,andpartialrolloutaccommodateheterogeneoustaskdurationswhilepreservingtrajectorycontinuityacrosspolicyupdates.Together,theseadvancesestablishanAscend-orientedtrainingfoundationforthecontinueddevelopmentofXing4acrossmodelscalesandincreasinglydemandingreasoningandagentworkloads.",
+      "published_date": "Nov 17",
+      "github_url": null,
+      "org_tag": "XingChen-AGI"
+    },
+    {
+      "title": "Jeveration: System One Models Now Generate",
+      "url": "https://huggingface.co/papers/2611.24738",
+      "likes": 149,
+      "date": "2026-11-22",
+      "abstract": "System One modelssuch as Jev return decisions through fast,parallel prediction. In this paper, we introduce Jeveration, showing that the same decision paradigm can also generate high-quality images in asingle forward pass. Jeveration builds on afrozen vision-language model, repurposing itsvisual-semantic knowledgeforholistic image generation. The key challenge is to maintainglobal consistency. A single prompt admits many valid images, yetparallel predictions must converge on a coherent whole. We therefore condition all positions on ashared random stateto coordinateparallel predictions, so that each draw yields a different but coherent image. Since the model tends to ignore this state underdirect image supervision, we first learn a distribution overdiscrete image codesto guidesingle-pass generation. Beyondtext-to-image generation, we further unifyimage-to-image generationanddense predictionwithin the same architecture, so that one checkpoint supports all three tasks, each in one forward pass. Experiments show that Jeveration generates a 512x512 image in 78 ms, up to 122x faster than existingunified models, while maintaining competitive image quality anddense predictionperformance.",
+      "published_date": "Nov 18",
+      "github_url": "https://github.com/Carol-lyh/Jeveration",
       "org_tag": "National University of Singapore"
     },
     {
-      "title": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation",
-      "url": "https://huggingface.co/papers/2611.12806",
-      "likes": 103,
-      "date": "2026-11-15",
-      "abstract": "Tactile sensing is an indispensable modality for contact-rich dexterous manipulation, a capability that hints at the ultimate frontiers of embodied intelligence. However, commercially available tactile sensors are still at a relatively early stage of development, with each type of sensor offering irreplaceable strengths alongside its own drawbacks. A key challenge is thus to free tactile understanding from sensor-specific physics, so thatembodied modelscan effectively leverageheterogeneous tactile data. To this end, we develop LingBot-Touch, atactile foundation modelcharacterized by the following properties. (i) Our model yields aunified representationacross different tactile sensors (i.e., piezoresistive, magnetic, and visuotactile sensors), and is easily extensible to new sensor types. (ii) The resultingtactile tokensareplug-and-play: they can be seamlessly integrated intopolicy modelsacross paradigms, fromdiffusion policytovision-language-action (VLA) modelssuch as π_{0.5} andLingBot-VLA, consistently enhancingmanipulation dexterity. (iii) Extensive experiments, spanning simulation and real-robot deployments across multiple hardware platforms, demonstrate that our tactile representation substantially benefits complex manipulation tasks while maintaining strong computational efficiency. We believe the findings in this work demonstrate the potential of leveragingcross-sensor datato scaletactile learning, and offer encouraging insights for the design of future hardware andembodied models.",
-      "published_date": "Nov 9",
-      "github_url": "https://github.com/Robbyant/lingbot-touch",
-      "org_tag": "Robbyant"
+      "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+      "url": "https://huggingface.co/papers/2611.18397",
+      "likes": 148,
+      "date": "2026-11-22",
+      "abstract": "We introduce Gamer, ageneralist agent frameworkbuilt forlong-horizon tasksin complex interactive environments. Itsend-to-end architecturecombinesperception,memory management, andmulti-step reasoning. A shared training and deployment pipeline supports interaction with both conventional 2D graphical interfaces and complex 3D simulated worlds. We firstcontinue pre-trainingon a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games andembodied environments, allowing the model to learnenvironmental dynamicsacross both physical and virtual domains.Sparse-thinking instruction tuningthen substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We train thepolicyfor long-horizon interaction with a stablemulti-turn reinforcement learningmethod that addressesfinite context windows, accumulatedrollout errors, andsparse rewards. For real-time interaction, acloud-edge inference engineserves numerous simulated game environments concurrently, supportsunbounded-context execution, and keepsonline inference latencylow. Across multiple challenging 3D open-world games, Gamer demonstrates solidgeneralizationand operational efficiency comparable to skilled players. It also achieves competitive results on a range of conventional 2D game benchmarks. These results suggest that even repetitive keyboard and mouse trajectories can support substantial gains from scaling data and learning algorithms. Training on these trajectories helps Gamer learn complex skills more steadily in environments with both physical and digital properties. This approach offers a path toward generalist agents that can interact across digital and physical worlds.",
+      "published_date": "Nov 13",
+      "github_url": "https://github.com/RainBowLuoCS/Gamer",
+      "org_tag": null
     },
     {
-      "title": "Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription",
-      "url": "https://huggingface.co/papers/2611.06043",
-      "likes": 93,
-      "date": "2026-11-15",
-      "abstract": "Streaming speech recognition is increasingly consumed by machines, such as translators and voice agents, that act on each token as it appears. A token that is later revised costs wasted work or a wrong action. In this work, we present Confucius4-R2T2 (short for Real Real-Time Transcription), astable-prefix streaming ASRmodel that never modifies its earlier output while maintaining high accuracy and low latency. R2T2 is obtained bypost-trainingQwen3-ASR-1.7Bon 1,500 hours of Chinese and English audio while freezing its pre-trainedaudio encoderandprojector. The adaptation is based on the concept ofLongest Stable Prefix (LSP), a new notion that we introduce in this work. We prove that LSP is monotone under theprefix order, consistent with the full-audio output, and maximal among labels that equal a whole earlier output. Learning from LSP labels converts afull-context modelinto a stable-prefix streaming one without any architectural change. Extensive evaluations show that R2T2 bringsstreaming recognitionclose to the base model's full-context quality while delivering stable text with lowemission lag. Its gains extend beyond thepost-traininglanguages, demonstrating a practical path fromfull-context ASRto stable streaming. We open-source the model weights and code at https://huggingface.co/netease-youdao/Confucius4-R2T2 and https://github.com/netease-youdao/Confucius4-R2T2.",
-      "published_date": "Nov 4",
-      "github_url": "https://github.com/netease-youdao/Confucius4-R2T2",
-      "org_tag": "Netease Youdao"
-    },
-    {
-      "title": "Few-Step Streaming Video Generation via Condition Shifting",
-      "url": "https://huggingface.co/papers/2611.14033",
-      "likes": 88,
-      "date": "2026-11-15",
-      "abstract": "Few-step samplingreduces the cost ofstreaming video generation.Distribution Matching Distillation(DMD) supervises few-step generators with a separatefake-score network, which adds training memory and computation and must track the evolving generator. We extendAPEXto streaming video by usingcondition shiftingto estimate thevelocity fieldof thegenerated distributionwithin the generator. The originaltext conditionselects generation, while ashifted conditionselectsfake estimationusing the same parameters. This removes the independent fake network while retainingS2-Avatar'sfrozen reference teacher,Self-Replay Forcing, andperceptual regularization. We evaluateAPEXon 180-second videos using three backbone evaluations per block and aone-step spatial Refiner, with a 70-case human study and a 320-caseStreamAV-Benchcomparison. Compared withS2-Avatar,APEXachieves higher video instruction fulfillment on theProgressive track(3.856 versus 3.831) and higher visual aesthetics across both tracks (0.641898 versus 0.632606). Human raters favorAPEXmost strongly on instruction following, with +30.0% net preference, followed by consistency and video quality at +4.3% each. Motion quality favorsS2-Avatar, audiovisual synchronization is predominantly tied, and usability is unchanged. Separate measurements under matched training settings show 4.4% lower peak allocated GPU memory per GPU and 9.2% shorter mean iteration time thanDMD.",
-      "published_date": "Nov 10",
-      "github_url": "https://github.com/shengshu-ai/Vidu-S",
-      "org_tag": "Tsinghua University"
-    },
-    {
-      "title": "P^2-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors",
-      "url": "https://huggingface.co/papers/2611.03953",
-      "likes": 70,
-      "date": "2026-11-15",
-      "abstract": "Multi-teacher on-policy distillationconsolidates expert capabilities by supervisingstudent-generated trajectories, whereastask arithmeticoffers a training-free alternative throughlinear parameter combinations. We view the linear combination of student and expert parameters as a singledifferentiable modeland proposeP^2-MOPD, which jointly optimizes themixing coefficientsand thestudent weightsunder the sameon-policy distillation objective. Unliketask arithmetic, which stays within the span of thefrozen student and expert parametersfor any choice ofmerging coefficients,P^2-MOPDkeeps the student trainable, so the experts act asparameter priorswithout confining it to this span. Across four domains at 1.7B and 4B scales,P^2-MOPDachieves faster and more balanced recovery thanMOPDfrom the same initialization, surpassing its final average recovery in half the training steps. At the end of training, our 1.7B model reaches 94.7% average recovery, versus 80.9% forMOPD.",
-      "published_date": "Nov 2",
-      "github_url": "https://github.com/SinuoWang/P2-MOPD",
-      "org_tag": "StepFun"
-    },
-    {
-      "title": "SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes",
-      "url": "https://huggingface.co/papers/2611.08264",
-      "likes": 69,
-      "date": "2026-11-15",
-      "abstract": "We identify a key limitation of existingfeed-forward 3DGSmethods:Gaussian attributesare typically predicted in aradial-distance-normalized spacethat canonicalizes a global radial statistic of the reconstructed geometry, while the spacing between neighboringGaussian centerscan still vary substantially acrossscene scales andcamera configurations. This mismatch induces systematic shifts inGaussian-scale targets, leading to ambiguous supervision. To address this, we propose SplatAnything withGaussian Spacing Normalization(GSNorm), which canonicalizes a robustscene-level statisticofGaussian spacingto provide a more consistent spatial reference for Gaussian prediction. To rigorously assess our method, we further establish a systematic benchmark spanning diverse datasets,input sparsity levels, and challengingextrapolated viewpoints. Extensive experiments demonstrate that SplatAnything achieves state-of-the-art performance, with particularly strong gains under substantial variations inscene scaleand viewpoint.",
-      "published_date": "Nov 5",
-      "github_url": "https://github.com/zju3dv/SplatAnything",
-      "org_tag": "Zhejiang University"
-    },
-    {
-      "title": "Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents",
-      "url": "https://huggingface.co/papers/2611.14320",
-      "likes": 66,
-      "date": "2026-11-15",
-      "abstract": "External memoryenablesLLM agentsto improve from experience by distillingtrajectoriesof past tasks into conciselessonsfor new tasks. However, memory can also lead tomemory-induced degradation, where an agent fails on tasks it would solve without memory, often because it follows a lesson that is incorrect, or misapplies or misreads a valid one. This is becauselessonsare inferred fromtrajectorieslabeled only with task success or failure, yet are typically provided without thetrajectoriesthey came from, leaving the agent no way to check them. To address this, we introduce WikiTrace, anevidence-linked memory systemdesigned to let agents check each lesson against its original trajectory. Specifically, motivated by the finding that a trajectory often still holds the evidence needed to catch an erroneous lesson, WikiTrace stores each lesson as a concise insight linked to a summary of why its trajectory succeeded or failed and to the raw trajectory itself. Then, on a new task, the agent starts from allinsightsand, whenever one lacks details needed to act, conflicts with another, or comes from a failed task, descends through its links withterminal toolsto fill in missing details or correct the insight before acting. We validate WikiTrace on fiveagentic benchmarks, showing that it consistently outperforms existing memory approaches and a baseline given the sameinsightsalone, while also reducingmemory-induced degradation. Our code is available at https://github.com/yukyeongleee/wikitrace",
-      "published_date": "Nov 10",
-      "github_url": "https://github.com/yukyeongleee/wikitrace",
-      "org_tag": "KAIST AI"
-    },
-    {
-      "title": "Sage-Taiyi: A Metacognitive Architecture for Scientific Discovery",
-      "url": "https://huggingface.co/papers/2611.12762",
-      "likes": 58,
-      "date": "2026-11-15",
-      "abstract": "WeintroduceSage-Taiyi,ametacognition-inspiredarchitecturethatusesaccumulatedscientificunderstandingtoguidewhattoinvestigatenextandhowtoinvestigateit.Throughexplicitmonitoringandcontrol,thesystemrevisesitsunderstandingofevidence,assumptions,andunresolvedquestions,thenusestheseassessmentstoadaptresearchtargetsandselectreusablereasoningmethods.OnTaiyi-Bench,anAIco-scientistideationbenchmarkcomprising265tasksfrom50papersacrosstendisciplines,Sage-Taiyiranksfirstonalleightmetricsofhistoricalrediscoveryandopen-endedideation,achievinganOverallscoreof54.0comparedwith47.9forthestrongestbaseline,AIScientist-v2.Italsoperformswellontwoexternalscientificideationbenchmarks.Fiveexpert-guidedcollaborationsfurtherconnectitsproposalstoexperimentalandcomputationalvalidationacrosschemistry,materialsscience,andengineering.Inchemistry,reaction-conditionoptimizationraisestheyieldofcobalt-catalyzedcarbonylationfromtraceamountsto84%andphotocatalyticallylicaminationfrom13%to69%.Theseresultssupportmetacognitiveregulationasanapproachtoscientificideationanditsprogressiontowardpracticalvalidation.",
-      "published_date": "Nov 9",
-      "github_url": "https://github.com/Alpha-Innovator/Sage-Taiyi",
-      "org_tag": "Shanghai AI Laboratory"
-    },
-    {
-      "title": "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
-      "url": "https://huggingface.co/papers/2611.10771",
-      "likes": 58,
-      "date": "2026-11-15",
-      "abstract": "Visual generative modelsincreasingly blur the line between synthesizing observations and simulating environments. Yet visual plausibility alone does not constitute successful world modeling: compelling outputs may lack persistent state, physical dynamics, or causally consistent responses to interactions. We define agenerative world modelas apredictive dynamical systemthat maintains a persistent, history-conditioned representation of an environment, updates that representation in response to actions or interventions, and generatestemporally coherent trajectoriesthat reflect outcomes under observed andcounterfactual interventions. From this definition, we derive an intelligence-oriented framework spanningperceptual grounding,persistent state modeling,controllable transformation,dynamics-aware prediction, andclosed-loop interaction. We present WorldFoundry, open-source infrastructure for reproducible inference and evaluation acrossvideo,3D and 4D,embodied action, andinteractive world systems. WorldFoundry unifies model and benchmark discovery, runtime and asset preparation,execution orchestration,artifact management, andinteractive visualization, whilemodality-specific adapterspreserve native inputs, execution semantics, output representations, and evaluation protocols. Explicit manifests, durable artifact contracts, andevidence-aware scorecardsseparate execution readiness from evaluative claims, making each claim traceable to its supporting artifacts. The catalog contains 270 model entries, 74 benchmarks, and 62 registered metric entries, with readiness and execution evidence recorded separately. WorldFoundry enables reproducible comparison of persistent, controllable dynamics across heterogeneous systems, advancing the field from perceptual synthesis toward measurable world intelligence.",
-      "published_date": "Nov 7",
-      "github_url": "https://github.com/OpenEnvision/WorldFoundry",
-      "org_tag": "OpenEnvision"
-    },
-    {
-      "title": "World In-Context Learning for Agentic Robot Manipulation",
-      "url": "https://huggingface.co/papers/2611.12885",
-      "likes": 57,
-      "date": "2026-11-15",
-      "abstract": "Trainedactionpolicieswritemanipulationskillintonetworkweights,tyingwhatislearnedtothedistributionitislearnedfrom.In-contextlearning(ICL)avoidsthiscouplingbuthasnotmatchedtrainedpolicies,becauseademonstrationrecordedinanotherscenecarriesnofeedbackfromtheworldtherobotcurrentlyfaces.Weobservethatwhatanagentlearnsincontextissemantic,recordingtaskstepsandobjectrolesratherthanvisualappearance,soexperiencegatheredinoneworldtransferstoanother.Basedonthisinsight,weproposeWorldIn-ContextLearning(WICL),aparadigminwhichafrozenmodelstartsfromademonstration,rehearsesthetaskinaworldsuchasasimulator,andwritesthefeedbackintoitscontextratherthanitsweights.WebuildRoboScript,amodularinfrastructurethatimplementsWICLforagenticmanipulation.Fromasingledemonstration,RoboScriptlearnseachtaskthroughrehearsalinsimulation,freezesthelearnedknowledgeasaTaskMemory,anddeploysthefrozenmemoryonnewsceneswithdataisolationthatensureseverydeploymentinputisavailableonarealrobot.Onall50tasksofRoboTwin2.0,RoboScriptreaches83.4%meansuccessacrosscleanandrandomizedsettingswithonedemonstrationpertaskandnogradientupdates,exceedingthestrongesttrainedactionpolicybyover20points.Themethodgeneralizesacrossvisualdistributions,improvesthroughreflection,scaleswiththefoundationmodel,andtransferstoaphysicaldual-armrobotthroughcross-embodimentmemoryadaptation.Withaworldintheloop,arobotcanlearnamanipulationtaskinitscontextaswellasitlearnsoneinitsweights.Allcodeisavailableathttps://github.com/ArcheOne-AI/RoboScript",
-      "published_date": "Nov 9",
-      "github_url": "https://github.com/ArcheOne-AI/RoboScript",
-      "org_tag": "ArcheOne-AI"
-    },
-    {
-      "title": "Toward the Era of Agentic Embodied Intelligence",
-      "url": "https://huggingface.co/papers/2611.09124",
-      "likes": 53,
-      "date": "2026-11-15",
-      "abstract": "Foundation modelsincreasingly guide robot actions, yet sustained autonomy requires efficient control and failure recovery. We introduceA2-MEAS, anembodied multi-agent frameworkbuilt around code as a scaling interface.Learned correction codescombinecorrective language,spatial evidence,execution history, andaction proposals.MetaBrainprovidestraining supervisionandruntime guidance. Acorrection encoderandadapterabsorb this knowledge intopolicy weightsduring training, while fresh codes adapt behavior withfrozen weightsat deployment. Theaction model,A2-WLA, addsmotion-aware historyand alatent world modelto avision-language-action policy. Surprisingly, this simple design withaction pretrainingandtask specializationreaches 0.5755 Q-score on the 50-task BEHAVIOR 2026 public subset beforeonline correction, 2.21x the 2025 winner's reported 0.2605 across different benchmark editions and training configurations. On all 100 BEHAVIOR 2026 public tasks,A2-MEASachieves 0.6411 Q-score and 45.40% task success. On RoboTwin 2.0,A2-WLAachieves 93.98% average success, rising to 95.05% with the complete system. Across 12 real-robot tasks in five household settings,A2-WLAachieves 57.92% average success versus 26.67% for pi0.5. In long-horizon pour-over coffee preparation, ahistory-conditioned adapterraises post-failure completion at two filter-handling steps from 14% to 94% and from 8% to 82%, compared withA2-WLAretries. Our training infrastructure delivers 427.1 samples per second, 4.03x the throughput of api0.5 reference implementationon matched hardware. We will release the system, models, training scripts, and infrastructure to support efficientembodied learning.",
-      "published_date": "Nov 6",
-      "github_url": "https://github.com/AutoLab-SAI-SJTU/A2MEAS",
-      "org_tag": "AutoLab"
-    },
-    {
-      "title": "Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization",
-      "url": "https://huggingface.co/papers/2611.11995",
-      "likes": 52,
-      "date": "2026-11-15",
-      "abstract": "Inthiswork,westudywhetherfrontieragentcancontinuallyimprovereal-worldAIinfrastructureoverlonghorizons.WeintroduceInfrathon,abenchmarkofdiverse,long-horizonAIinfrastructureoptimizationtasksacrossdifferentlevels.Weevaluatesixmodelsacross150runswith24-hourbudgets,totalingover10,000GPU-hours.Ourresultsshowthatmodelrankingsvarywiththeevaluationhorizon,while135ofthe150runsachievefurtherimprovementsduringthesecondhalfoftheirbudgets.Thesefindingsindicatethatshorterevaluationscanoverlookbothoptimizationgainsandchangesinrelativemodelperformance.Wealsofindagentscandiscoversolutionsthatoutperformhuman-designedbaselines:ClaudeOpus5.5increasesthemeanKV-cachecompressionratiofrom6.82%withthehuman-designedQuant-VideoGencodecto19.86%.Analysisofagenttrajectoriesidentifiestaskviolations,unreliabletesting,andprematurecompletionasbarrierstosustainedimprovement.Together,OurInfrathonframeworkprovideresourcesforconstructinglong-horizontasks,evaluatingfrontieragents,anddiscoveringgoodinfrastructuresolutions.",
-      "published_date": "Nov 9",
-      "github_url": "https://github.com/InfrathonX/Infrathon",
-      "org_tag": "University of Washington"
-    },
-    {
-      "title": "BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model",
-      "url": "https://huggingface.co/papers/2611.14815",
-      "likes": 50,
-      "date": "2026-11-15",
-      "abstract": "Drivingworldmodelsaimtosimulatehowasceneunfoldsunderdifferentegoactions.Thisrequiresplausiblemotionofsurroundingvehiclesaswellaspreciseego-trajectorycontrol.Learningvehiclemotionfromperspectivevideoaloneischallengingbecausemotionisentangledwithappearanceandvehiclescanbeoccluded.Priorworkthereforeconditionsvideogenerationonlayoutsthatspecifyvehiclemotion,providingcontroloversurroundingvehiclesbutrequiringtheirfuturetrajectoriesasinputs.WeintroduceBirdDreams,anautoregressivedrivingworldmodelthatjointlygeneratesperspectivevideoandaschematicbird's-eye-view(BEV)video,makingscenelayoutpartofthepredictedfuture.TheBEV,renderedfromsceneannotationsfortraining,depictsroadsandvehiclesassimpleshapesatafixedmetricscale,providingatop-downviewoftheirpositionsandmotionwithreducedocclusionbetweenvehicles.Perspectivevideo,bycontrast,retainsscenedetailsthattheBEVomits,suchastrafficsignalsandobjectappearance.Jointattentionbetweentwovideodiffusiontransformers,oneperstream,letseachstreaminformtheotherduringgeneration.ThepredictedBEValsoprovidesageometricinterfaceforegocontrol:wetranslateandrotateitslatestframealonganinputegotrajectoryandusetheresultingframesasasoftconditionthatshowshowthescenewouldappeartomoveifonlytheegovehiclemoved.Atinference,BirdDreamsgeneratesbothvideosfromasinglecameraimagewithoutrequiringanHDmaporvehicle-stateinputs.OnPhysicalAI-AVandnuScenes,BirdDreamsfollowsinputegotrajectoriesmorefaithfullythanpriordrivingworldmodelsandgeneratesmoreplausibleegomotionwithoutego-actionconditioning.HumanevaluationshowsthatBirdDreamsoutperformsaperspective-onlybaselineingeneratingrealisticsurrounding-vehiclebehavior.",
-      "published_date": "Nov 10",
+      "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
+      "url": "https://huggingface.co/papers/2611.18359",
+      "likes": 136,
+      "date": "2026-11-22",
+      "abstract": "The release of GPT-6 Astra marks the emergence of a new paradigm in robotics:agentic robotics. Within weeks, frontier models withagentic harnessesmatched or exceededtask-specific policieson manyembodied benchmarks. Instead of training a dedicated policy for each family of tasks, an agentic robotic system applies afoundation modeltoopen-world embodied tasks. It operates in a closed loop: observing the environment, interpreting user intent, reasoning about the task, invoking skills and tools, verifying outcomes, and adapting its strategy. Despite these advances, the community has yet to converge on a shared definition, a reliable evaluation framework, or a research roadmap. We argue thatEmbodied System 2, realized by afoundation modeltogether with anembodied harness, forms the decision-making core ofagentic robotics. Its central challenge is to translate general-purpose reasoning into effective and verifiable actions under physical constraints such as limited reaction time, mechanical limits, unpredictable environment changes, and irreversible consequences. Motivated by this perspective, we propose an evaluation framework that measures both model capabilities andclosed-loop systemperformance. Furthermore, we identify the principles that carry over fromdigital to physical agentsand the challenges that must be addressed to achieve reliablephysical autonomy. On top of theEmbodied System 2and the evaluation framework, we envision a research roadmap towardsustained autonomy: the ability to perform work safely and reliably with progressively broader responsibility, from executing individual primitives to fulfilling standing roles.",
+      "published_date": "Nov 13",
       "github_url": null,
-      "org_tag": "NVIDIA"
+      "org_tag": "Grid Robotics"
     },
     {
-      "title": "Scaling Mathematical Proof Supervision from Structured Textbooks",
-      "url": "https://huggingface.co/papers/2610.40394",
-      "likes": 47,
-      "date": "2026-11-15",
-      "abstract": "Mathematical supervision forlanguage modelsis typically flattened into isolated problem-solution pairs, discarding the curricular organization and evidential structure of the original sources. We introduce TOME-Math (Textbook-Oriented Mathematical Evidence), a large-scale corpus that converts 2,118 textbooks spanning the core areas of university-level mathematics subjects into approximately 380K structured proof-supervision records while preserving chapter order, proposition-proof links, dependency references, and source provenance. Leveraging these structural signals, we explorecurriculum learningacross multiple mathematical subjects and characterizescaling patternswith supervision volume and source breadth. At full scale,fine-tuningon TOME-Math raises the unweighted mean score across our held-out evaluations and established public benchmarks by 16.7 percentage points over the base model, while exceeding all three publicinstruction-data baselinesevaluated in aggregate. Our findings highlight structured textbooks as both a scalable source of mathematical supervision and an empirical framework for studying the impact of data organization onmathematical reasoning. We will release the corpus to facilitate further research on structured mathematical supervision.",
-      "published_date": "Oct 29",
+      "title": "InclusionMed: Benchmarking AI for Inclusive Healthcare",
+      "url": "https://huggingface.co/papers/2611.21218",
+      "likes": 104,
+      "date": "2026-11-22",
+      "abstract": "Advancing medical AI for inclusive healthcare requires evaluation across diverse healthcare roles, tasks, and care settings, but benchmark coverage remains uneven. We introduce InclusionMed, an open medical AI evaluation initiative for inclusive healthcare. TheInclusionMed Atlasorganizes benchmarks across three healthcare roles and three AI capabilities. For the first release, we selected four public benchmarks from 388 candidates through structured audits and independent reproduction. WithInclusionMed-DxFiles, our privatediagnostic reasoning benchmark, the Atlas contains five benchmarks covering three of its nine role--capability cells. We evaluated frontierlarge language modelson the Atlas and aggregated their results into theInclusionMed Index, with overall scores ranging from 17.5 to 49.1 out of 100. The Index also reports scores by healthcare role and AI capability, showing that a model's rank varied with the role or capability considered. A within-benchmark analysis usingtask-level tagsshowed that the ten highest-ranked models in the Index all scored higher on patient communication than on clinical decision-making. Models with similar Index scores also differed substantially in estimatedinference cost. These findings highlight the need for evaluation covering more diverse healthcare needs and for context-specific model selection. Through open collaboration and community contributions, InclusionMed seeks to ensure that diverse healthcare needs worldwide shape how medical AI progress is defined and measured.",
+      "published_date": "Nov 16",
+      "github_url": "https://github.com/panuvi/inclusionmed",
+      "org_tag": null
+    },
+    {
+      "title": "Sage S2.1 Flash Technical Report",
+      "url": "https://huggingface.co/papers/2611.21072",
+      "likes": 98,
+      "date": "2026-11-22",
+      "abstract": "WeintroduceSageS1.5Flash,a320-billion-parametergeneral-purposemixture-of-expertsmodeldesignedtoreasonoverscientificevidenceandactininteractiveenvironments.SageSci-Perceptionusesdedicatedencodersformoleculargraphsandbiologicalsequencesandrepresentsspectraasorderedpatchesofmeasurements.Modality-specificprojectorsmaptheserepresentationsintotheinputspaceofasharedbackbone,whichprocessesthemalongsidetextandimages.Todevelopthemodel'sagentcapabilities,weconstructverifiableenvironmentsfortooluse,search,andcoding,aswellasspecializedworkflowsinvolvingmachinelearningexperimentsandscientificsoftware.Taskcompletionischeckedagainstexecutionresults,changesinenvironmentstate,orsubmittedartifacts.WeevaluateSageS1.5Flashon33benchmarksacrosssevendomains.Intheprimarycomparisonagainstfivebaselines,itranksfirstonOfficeQAPro(72.2),MLE-benchLite(90.3HumanRank),HarveyLAB,andSpreadsheetBench~2,andsecondonOSWorld-Verified(85.2),WebArena-Verified(67.6),andDeepResearchBench~II(54.2).Theseresultsshowparticularstrengthsinusingdocumentaryevidence,producingverifiableworkbooks,andcarryingoutmachinelearningtasks,alongsidecompetitiveperformanceindesktopandbrowserworkflowsthatrequirethemodeltoactonvisualfeedback.",
+      "published_date": "Nov 16",
+      "github_url": "https://github.com/InternLM/Sage-S2.1-Flash",
+      "org_tag": null
+    },
+    {
+      "title": "AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs",
+      "url": "https://huggingface.co/papers/2611.17621",
+      "likes": 94,
+      "date": "2026-11-22",
+      "abstract": "Kernel optimizationis essential for efficientlarge language model (LLM)training and inference onAscend NPUs. Existing Ascendkernel benchmarksprimarily focus onkernel generation, with less emphasis on the ability ofagentsto optimize existing implementations underinput configurationsdrawn from real workloads. To address this requirement, we introduce AscendGYM, a benchmark whose initial suite comprises 48 kernels across three difficulty levels. Each kernel is paired with test cases whose data types andtensor shapesare collected from real-world training and inference tasks. Consequently, performance improvements on AscendGYM map directly to the corresponding workloads. In terms of usability, two evaluation modes are supported in AscendGYM:model evaluationandmodel-harness evaluation. Thekernel optimizationcapabilities of both trained models andcustom agentsare allowed to be measured. It provides a complete execution environment that closely reproduces howAscend kernelsare invoked in practical pipelines. Formodel evaluation, it additionally includes abuilt-in harnessequipped withsearch orchestrationandexperience accumulation. Finally, we propose a new metric, theSpeedup-Token Score (STS), which quantifies performance gains relative totoken cost. By jointly considering speedup and cost, STS enables the assessment of practicalkernel optimizationcapability of a model or harness under an acceptable budget. AscendGYM is available at https://github.com/SLAI-AITP/AscendGYM.",
+      "published_date": "Nov 13",
+      "github_url": "https://github.com/SLAI-AITP/AscendGYM",
+      "org_tag": "SLAI-AITP"
+    },
+    {
+      "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
+      "url": "https://huggingface.co/papers/2611.21003",
+      "likes": 89,
+      "date": "2026-11-22",
+      "abstract": "WepresentK2-Horizon,afleetofsixfullyopenlanguagemodels,froma0.9Bdensemodeltoa375B-A23BMoE,builtforgeneral-purposereasoningandagenticworkacrossmathandscience,softwareengineering,deepresearch,officeautomation,andbeyond.Themodelsleadorarecompetitivewithstrongopenmodelsoftheirsizeonagenticandcodingbenchmarks.Onthemodelingside,tostrengthenreasoning,weintroduceMixture-of-ValueAttention(MoVA),applyingMoEtoattentionvalueprojections,andsoftplusattentiongating,amoreflexible,theoreticallymotivatedgate.Our36B-A4Bmodelusesbothandnearlymatchesa32Bdensemodeltrainedonthesamedata,withone-sevenththeactiveparameters.WealsointroduceUno,losslessdiffusionadaptersthatspeedupdecodingbyupto2.2xwithoutaseparatedraftmodel.OurreleasefollowstheLLM360definitionofopensourcefortransparencyandreproducibility:thefulldevelopmenthistory,includingintermediatecheckpointsfromeverytrainingstage,pre-trainingdata,traininglogs,andalltraining,evaluation,andinfrastructurecode,notablyourproduction-scalexLLMframeworkfordenseandMoEtrainingandtheRL360reinforcement-learningstack.Beyondthedataitself,wereleaseanddocumentindetaileverypipelinethatbuiltit,thepartofmodeldevelopmentthatopenreleasesmostrarelydisclose.Thesepipelinesproducedroughly10Tsyntheticpre-trainingtokens,showingthatsyntheticdatacanbeamajoringredientofpre-trainingatscale.Fourofthemodelsshareone22T-tokenpre-trainingcorpusandrecipe,revealingconsistentscalingbehaviorandenablingcontrolledstudiesofscaleandsparsity.Allartifactsareavailableathttps://ifm.ai/k2/",
+      "published_date": "Nov 16",
       "github_url": null,
       "org_tag": null
     },
     {
-      "title": "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models",
-      "url": "https://huggingface.co/papers/2611.16748",
-      "likes": 46,
-      "date": "2026-11-15",
-      "abstract": "Video generation modelsproduce visually realistic videos but still struggle withphysical dynamicsandcausal consistency. Learning from generated videos requires fine-grained physical supervision, yet reliable quality judgments, correction pairs, and controlled variations are difficult to obtain.Large language models(LLMs) possess physical knowledge, but struggle to reliably guidevideo generation modelsin producing their training videos. We presentPhysLoop, a unified harness designed to supportphysically grounded self-improvementinvideo generation models. The harness guides and constrains LLMs throughout video generation, selection, and correction, distilling their physical knowledge into physically consistent videos. The framework supportscontrollable training-data constructionandinference-time video repair. By identifying and correcting failures,PhysLoopmarks a key milestone towardrecursive self-improvement(RSI) invideo generation modelswith limited human intervention. We release 100K videos spanning diverse, realistic indoor and outdoor scenes, along with generation tools and two evaluation datasets:PhysLoop-GenandPhysLoop-Repair. We evaluatecontrollable generationandlocalized repairon these datasets, respectively, and assess physical behavior on the externalPhysics-IQ Verified benchmark.",
-      "published_date": "Nov 12",
-      "github_url": "https://github.com/DAGroup-PKU/PhysLoop",
-      "org_tag": "DAGroup-PKU"
-    },
-    {
-      "title": "G-STAR: Group-Scaled Token Capacity for Deeply Compressed Autoregressive Generation",
-      "url": "https://huggingface.co/papers/2611.13004",
-      "likes": 45,
-      "date": "2026-11-15",
-      "abstract": "Discreteautoregressivemodelsofferascalableframeworkforimagegeneration.However,theyfaceafundamentaltrade-off:longtokensequencespreserverepresentationqualitybutslowgeneration,whileaggressivespatialcompressionreducesrepresentationcapacity.Basedonproductquantization,weshowthat,underafixednominalinformationbudget,groupsizeshouldscalequadraticallywiththeper-axisspatialcompressionfactor.Buildingonthisprinciple,weproposeGSTAR,aspatial--groupco-scalingframeworkthatenables\\(32\\times\\)andeveneffective\\(64\\times\\)compressionwhilepreservingstrongreconstruction,understanding,andgenerationperformance.Sincelargergroupsintroduceintra-groupdependenciesthatmustbemodeledefficiently,weanalyzetheirimpactoninferencelatencyandgenerationqualityandintroduceasemi-autoregressivedecoderthatcombinesparallelfeaturecomputationwithlightweightcausalmodeling.Withthesedesigns,ourhighlycompressedmodelsperformcompetitivelywithleadingmodelsacrossfiverepresentativetext-to-imagebenchmarks(GenEval,DPG-Bench,PRISM,LongText-Bench,andQwen-Image-Bench).At\\(1024\\times1024\\)resolution,ourmodeldeliversa\\(20\\times\\)speedupoverpriordiscreteautoregressivemodels,generatingeachimagein2.5secondsonasingleNVIDIAH200.Together,theseresultsshowthathighlycompresseddiscreterepresentationscanenablehigh-qualityautoregressivegenerationatlowlatency.",
-      "published_date": "Nov 8",
-      "github_url": "https://github.com/DAGroup-PKU/G-STAR",
-      "org_tag": "LongCat"
-    },
-    {
-      "title": "Tree-Ising: Repairing Language Models with Bit-Level Ising Edits",
-      "url": "https://huggingface.co/papers/2611.14210",
-      "likes": 45,
-      "date": "2026-11-15",
-      "abstract": "Weight-space programming, introduced in recent MIT work by Takehi et al., enables afrontier LLM agentto read a network's weights and write a repair. TheirGPT-6 Astra agentcorrected thereasoning loopsofQwen3.5-0.8Bwithoutgradients, using 158 agent turns, 89.7 million tokens, and 50 forward-pass requests. Our method, Tree-Ising, casts this repair as asparse discrete optimizationproblem over the model's ownBF16 weights.Forward statisticsdefine an objective that weakens aloop direction, strengthens aconcluding direction, and preserves the layer's output onproductive tokens. Within astate-tree representation, wherelossless BF16 storageacts as a special case, the admissible edits aresign flipsandexponent shiftsthat preserve allshared group exponentsandmantissas. We decompose this objective exactly into independentQUBO(Ising) problems, one peroutput row, which we solve on aGPUusingsimulated annealingorquantum-inspired simulated bifurcation. On the agent's two layers, Tree-Ising achieves 54.6% onMATH-500, outperforming the agent's edit (51.7%) under the same evaluation protocol, while the base model scores 7.9% as reported. The simulated bifurcation solver yields a statistically indistinguishable repair at 55.1%. Both solvers outperform the agent edit across all five math benchmarks, with statistically significant improvements onMATH-500andGSM8Kafter correcting for multiple comparisons. Our approach modifies 13% to 17% fewer weights and reduces BF16 bit flips by a factor of 2.2 to 2.3. It requires only four forward-pass requests and zero LLM tokens, with the annealing recipe costing about $0.90 inGPUtime. OnQwen3.5-2B, with layers and dose selected using only the base model, the same recipe increasesgreedy GSM8K accuracyfrom 21.6% to 69.4%. As a proof of concept, we execute an eight-variable repair subproblem usingQAOAon anIBM Heron processor.",
-      "published_date": "Nov 10",
-      "github_url": "https://github.com/TheQuantumGOAT/Tree-Ising",
-      "org_tag": null
-    },
-    {
-      "title": "PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?",
-      "url": "https://huggingface.co/papers/2611.08175",
-      "likes": 42,
-      "date": "2026-11-15",
-      "abstract": "Automatingprintedcircuitboard(PCB)routingrequirescoordinatingboard-levelconnectivitydecisionswithgeometricexecutionunderstrictdesignrules.Althoughrecentagentscaninteractwithnativeroutingtools,reliableroutingoncomplexboardsremainschallenging.WepresentPCBRouteAgent,amultimodalPCBroutingagentinspiredbyhowhumanengineerscoordinateglobalstrategywithlocalexecution.AGlobalRoutingPlannercombinesboardimagesandstructuredelectricalandgeometricinformationtospecifyconnectiontopology,routingorder,corridors,andlayertransitions.ADetailedRoutingExecutorrealizestheseguidesthroughKiCad'snativeroutingengineandperformsboundedlocalrecovery.Unresolvedfailuresarereturnedasstructuredfeedback,enablingtargetedguiderevisionswhilepreservingacceptedroutes.WeevaluatePCBRouteAgenton247syntheticandreal-worldboardsfromfourPCBWorld-Benchtestsplits.Itachievesclean-passratesof100%,94.9%,100%,and40%onD2,D3-A,D3-B,andD3-C,respectively.Onthethreereal-worldsubsets,PCBRouteAgentoutperformsthebestevaluatedbaselineinclean-passrateby13.9,36,and10percentagepoints,respectively.",
-      "published_date": "Nov 5",
-      "github_url": "https://github.com/chip-ai-agent/PCBRouteAgent",
-      "org_tag": null
-    },
-    {
-      "title": "OneTrans-GSR: A Generative Slate Ranking Paradigm Unifying Reranking and Mix-Ranking with One Autoregressive Transformer",
-      "url": "https://huggingface.co/papers/2611.04720",
-      "likes": 41,
-      "date": "2026-11-15",
-      "abstract": "Industrial recommender systems allocate substantial computation topointwise candidate scoring, yet separatererankingandmix-rankingstages still assemble the finalexposure slateusing hand-crafted rules and specialized low-capacity models.Mix-rankingcombines product cards, short videos, livestreams, and advertising cards supplied by distinct upstream business channels. Although these rules and models encode valuable domain knowledge, they are inherently limited in leveraging additional data and computation. They constrain the combinatorial space of candidate slates and determine objective trade-offs through manual tuning. To enable scalable and effectiveslate generation, we reformulatererankingandmix-rankingas a unified learning problem whose performance can improve with computation. Specifically, we instantiate this formulation across thererankingandmix-rankingstages and proposeOneTrans-GSR, a singledecoder-only policythat extends our deployedOneTrans backboneto generate theexposure slateend-to-end. During training, areward modelevaluates complete slates and guidesreinforcement learningtoward slate-level and long-term objectives. Duringdecoding,business constraintsare explicitly enforced. Offline evaluation shows that slate quality consistently improves as reward-model and policy compute increase. Deployed in a large-scale industrial recommendation system,OneTrans-GSRmixes heterogeneous content types within a unified slate. In online A/B tests, it improves GMV/u by 2.63%, advertiser value by 2.06%, and repurchase rate by 2.03%, while reducing end-to-end latency across thererankingandmix-rankingstages by 13%. These results mark a paradigm shift inslate generation: moving beyond human-engineered heuristics toward a general learned policy creates a scalable path for further algorithmic optimization and compute-driven improvement.",
-      "published_date": "Nov 3",
-      "github_url": null,
-      "org_tag": "ByteDance"
-    },
-    {
-      "title": "Duo: A Reciprocal World Model for Full-Duplex Interaction",
-      "url": "https://huggingface.co/papers/2611.15131",
-      "likes": 40,
-      "date": "2026-11-15",
-      "abstract": "In this report, we introduce theReciprocal World Model(RWM) and presentDuo v1, afull-duplex world modelthat continuously perceives audiovisual inputs while responding to users in real time. The RWM treats intelligence and physical reality as equally fundamental to what constitutes a world. Existing world models largely focus on simulating the latter, leaving reasoning and decision-making as external controls rather than intrinsic parts of the world itself. In RWM, we identify two equally fundamental capabilities:Intent, which provides the cognition underlying world interactions, andRealization, which generates coherent audio-visual behavior. To realize this formulation,Duo v1introduces three key technical designs: (1) Leveragingautoregressive modelingforcontinuous interaction reasoningandparticipation decisions, rather than restricting it to instruction understanding fordiffusion models. (2) Constructingchunk-specific conditionsand synchronize tokens acrossIntentandRealizationon aunified timeline.Module-specific attention masksenforcecausal dependenciesboth within and across chunks, preventing access to future inputs. (3) Mitigatingdistribution shiftin both modules throughdual rollout distillation, training onautoregressively generated Intent tokensandsynthesized audiovisual historiesfromRealization. Both modules continuously perceive real-time audio, video, and text, enablingfull-duplex interactionwith spontaneous conversations and interruptions. Beyond conversation, users can share real objects, reshape virtual scenes, guide assistants, or play audiovisual games without mouse or keyboard controls. The release ofDuo v1makes our first step, with the next version coming soon. We look forward to broader exploration of this emerging field.",
+      "title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+      "url": "https://huggingface.co/papers/2611.15789",
+      "likes": 87,
+      "date": "2026-11-22",
+      "abstract": "Controllablereal-worldvideogenerationmodelscanconditiononarenderedgrayboxproxyvideo,whichfixeslayout,motionandcamera.Codingagentscanbuildsuchvideosbyreconstructinga4DsceneinBlender,yetnobenchmarkchecksboththesevideosandthelong,multi-shotscenesbehindthem.WeintroduceVibePrevisBench,abenchmarkfor4Dscenereconstruction:anagentturnsabriefintoanexecutable4Dsceneandrendersitsproxyvideo.Its242tasksspanfourinputkinds,includingscripts,photos,continuations,andreferencevideos.Eachdeliveryisscoredalongtwoevaluationdimensions.Rule-basedSceneCheckre-runsthecodeandcomparestheexported4Dscenewithhiddengroundtruthfactsinninedimensions.VLM-basedScreenCheckasksaVLMjudgewhetherthefactsthatpasscanberecognizedintheproxyvideo.Weanalyzetheevaluationresultsandtrajectoriesof11frontiercodingagentsandidentifythreekeyobservations.First,multimodalunderstandingseparatestheagents,especiallyinunderstandingspaceandcameramotion.Second,allagentsseemtoalreadymasterbasiccameraworkandstaging,andfailatchallengingrequests.Third,agentsinspecttheirownrendersbutfailtocorrecttheirerrors.Agentsthusneedbettervisualunderstandingofspaceandcamera,explicitchecksforchallengingrequests,anditem-by-itemverificationofrendersagainstthebrief.",
       "published_date": "Nov 11",
-      "github_url": "https://github.com/inclusionAI/Duo",
-      "org_tag": "inclusionAI"
+      "github_url": "https://github.com/vibeprevisbench/vibeprevisbench",
+      "org_tag": "Kling-Keye"
+    },
+    {
+      "title": "AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data",
+      "url": "https://huggingface.co/papers/2611.19937",
+      "likes": 74,
+      "date": "2026-11-22",
+      "abstract": "Real-world portfolio management requires converting noisy market observations into coordinated, simultaneous allocations across multiple assets under shared capital constraints. Advances in forecasting models and alpha discovery help identify opportunities. However, traditional pipelines often decouple signal forecasting from portfolio construction, potentially misaligning learning with allocation and execution objectives. We present AllocFlow, an end-to-endflow-matching frameworkthat directly generates joint portfolio allocations from raw multi-asset market histories. To capture dependencies among portfolio positions, AllocFlow employs across-asset flow Transformerconditioned ontemporal market representationsto generate continuous, signed position weights across all instruments jointly. To address the sample inefficiency and instability of learningcontinuous allocation policiesfrom scratch, we establish atwo-stage training scheme:strategy-supervised imitationshapes a structured distribution of candidate portfolios, followed bygroup-relative reinforcement learning(RL) that refines joint decisions usingportfolio-level financial rewardsand afrozen policy reference. On hourly cryptocurrency perpetual futures, RL refinement raises the annualized net return of the imitation policy from 27.79% to 51.38% and its Calmar ratio from 0.955 to 4.043, surpassing the teacher strategy on every metric, and AllocFlow reaches a Calmar ratio of 4.90 on six further months of unseen 2026 data without retraining.",
+      "published_date": "Nov 15",
+      "github_url": "https://github.com/allocflow/AllocFlow",
+      "org_tag": "Nanyang Technological University"
+    },
+    {
+      "title": "Tideway: Phase-Aware Tiered Memory Management for MoE Inference on Consumer Devices",
+      "url": "https://huggingface.co/papers/2611.14848",
+      "likes": 67,
+      "date": "2026-11-22",
+      "abstract": "Large language model (LLM) agentsare rapidly becoming a dominant paradigm for AI applications. Recently, there is a growing demand to deploy large-scaleMixture-of-Experts (MoE) modelslocally on consumer PCs to balance data privacy, API costs, andinferenceefficiency. However, unlike datacenter servers with abundant DRAM, consumer devices are tightly constrained in bothGPU VRAMandhost RAM, forcing massive MoE weights to spill across VRAM,host RAM, and SSD. Under such spilling, we observe that existing systems fail to fully utilize this memory hierarchy, treating the tiers as independent caches and thrashing ininference.\n  We present TIDEWAY, a system for efficientinferenceof large MoE models on memory-constrained consumer devices. Our core insight is to managehost RAMandGPU VRAMas a unified memory pool. Within this pool, TIDEWAY couplesphase-aware memory layouts, which adapt to the distinct access patterns ofprefillanddecode, with an execution engine that optimizesCUDA Graph executionunderexpert paging. Our evaluations on representative consumer hardware with frontier MoE models demonstrate that TIDEWAY significantly outperforms state-of-the-art systems. On average, TIDEWAY achieves speedups of 1.97x in end-to-end latency and 2.40x inTime-to-First-Token (TTFT), along with 1.61x higherdecode throughputagainst the fastest baseline.\n  Our source code is publicly available at https://github.com/Afterglow231/Tideway .",
+      "published_date": "Nov 10",
+      "github_url": "https://github.com/Afterglow231/Tideway",
+      "org_tag": "Duke University"
+    },
+    {
+      "title": "Weight-Space Programming Doesn't Need Transformers",
+      "url": "https://huggingface.co/papers/2611.22055",
+      "likes": 59,
+      "date": "2026-11-22",
+      "abstract": "Standardneural architecturessuch as theTransformerwere chosen because they train well withgradient descentand run fast on GPUs. Inweight-space programming, alarge language model(LLM) writestarget weightsby hand withoutgradient-based training, so those reasons no longer apply. Should we keep theTransformer? Given minimal guidance, ten labeled examples, and a sandbox, mainly on multiple-choice questions, we task three frontier LLMs with either generating the weights of a fixed architecture or designing the architecture themselves. When free to design, all three compile plain-text facts into asparse tablequeried by a fixed procedure, reaching up to 54.4% test accuracy. An LLM-designed model achieves higher test accuracy than the most accurate releasedTransformerthat the same LLM wrote while using about 1,800x fewer parameters. Without gradients, they choose a table, in which the LLM can state what each weight means and can find and rewrite a wrong one. Each wrong answer points to one row, and removing a row changes about one other answer. From this, we propose anassociative-memory-based modelup to 17x faster on GPUs than a same-sizedTransformer. We also testpretrained weights, other benchmarks, and tasks where models generate answers. Pretrained LLMs remain more accurate; the claim concerns which structure to build when writing weights.",
+      "published_date": "Nov 17",
+      "github_url": "https://github.com/effl-lab/Weight-Space-Programming",
+      "org_tag": null
+    },
+    {
+      "title": "MIRIX-2.0: Multi-Agent Memory System",
+      "url": "https://huggingface.co/papers/2611.12068",
+      "likes": 56,
+      "date": "2026-11-22",
+      "abstract": "Long-term memoryletsLLM agentspersonalize, stay consistent, and reuse what worked before.Parametric memoriesneed training, consolidation can lose details for good, and keeping every record leaves a growing store to search. We present MIRIX-2.0, amulti-agent memory systemdesigned to be practical, accurate, and efficient at once. It is the most accurate of the compared systems on four of five QA benchmarks. It reaches 91.4% on LoCoMo and 72.6% on LongMemEval-S, where it leads the strongest baseline by 14.3 points, and withAutoDreamdisabled it gains 31.0 and 22.0 points overHyperMemon single-hop andmulti-hop document QA. Asprocedural memory, it yields the highest mean success among the compared memory methods on ALFWorld and WebShop and reaches 49.2% on MetaClaw-Bench, against 44.0% for MetaClaw'sskill library. Sixtyped memory agentskeep complete records as the system of record, and aprovenance hypergraphindexes episodic andsemantic recordswithn-ary framesthat cite their rows. Retrieval runs under explicit budgets, so the evidence a question inspects does not grow with the history.AutoDreammerges duplicate anchors outside the write path without rewriting any record, and it distills task sessions into skills. WithAutoDreamdisabled, MIRIX-2.0 answers faster thanHyperMemon all five timed benchmarks. It needs nofine-tuning, runs withclosed and open models, and its code is public.",
+      "published_date": "Nov 9",
+      "github_url": "https://github.com/Mirix-AI/MIRIX",
+      "org_tag": null
+    },
+    {
+      "title": "WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection",
+      "url": "https://huggingface.co/papers/2611.21373",
+      "likes": 53,
+      "date": "2026-11-22",
+      "abstract": "Recent advances invideo generationcall for reliable detection grounded in explicit forensic evidence. However, current methods primarily depend on single-passchain-of-thought reasoningthat overlooks brief or localized artifacts, or on predefinedmulti-agent workflowsthat offer limited flexibility in selecting relevant inspections. Even with adaptive investigation, optimizing the investigation policy alone does not directly improve the forensic capabilities of fixed experts. We introduce WeVisForensics, anagentic frameworkin which amain investigator agentcoordinates aself-evolving libraryofforensic inspector sub-agentsspanningvisual and audio cues. The investigator learns which artifact type to examine, over which window, and when to conclude, and these interactions provide shared feedback for both levels of agents. Ourdual-timescale policy optimizationstrategy,DTPO, closes this loop through fastreinforcement learningof the investigator and slower refinement of the inspectors, guided byannotated artifact intervals, to report subtle artifacts they once dismissed. Furthermore, we curateForenCue-30K, combining role-specific forensic annotations and interaction trajectories to supervise individual inspections and their coordination, with an accompanyingreinforcement-learning pool. Experiments show that WeVisForensics averages 95.2% detection accuracy across in-domain, out-of-domain and agentic benchmarks, 9.0% above the strongest prior detector, while grounding its verdicts in localized evidence.",
+      "published_date": "Nov 16",
+      "github_url": "https://github.com/Tencent/WeVisForensics",
+      "org_tag": "Tencent"
+    },
+    {
+      "title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
+      "url": "https://huggingface.co/papers/2611.20218",
+      "likes": 53,
+      "date": "2026-11-22",
+      "abstract": "Acoding agentworking within a software organization must establish what to build, collaborate with colleagues, and verify what it delivers. We introduce SWE-CoWork, abenchmarkcomprising 101 development assignments across 101 real repositories, 11 programming languages, and 12 application domains. Each assignment places an agent in a simulated engineering organization with 26 colleagues who have distinct responsibilities, bounded knowledge, and controlled collaboration behavior. Starting from a brief handoff, agents must recover requirements distributed across colleagues and workplace records, reconcile conflicting evidence, and implement changes evaluated by private executable tests. We evaluate eleven models and find a substantial gap between partial implementation and complete task delivery. The two leading models satisfy approximately 63% offail-to-pass (F2P) testsbut complete fewer than 8% of assignments. Providing complete requirements upfront improves F2P by approximately 16 percentage points for Seed Evolving and GPT-6 Astra, yet leaves complete task success unchanged.Requirement-level trajectory analysisreveals failures throughout the delivery process: Claude-Opus-5.5 directs a mean of 93% of first questions about queried cards to their accountable owners across runs but obtains only 64% of colleague-held requirements. Deferred questions go unfollowed, implementations remain incomplete even after requirements are acquired, and 31% of requirements reported as completed fail their tests. These findings highlight sustainedrequirement tracking, from clarification through implementation, verification, and handoff, as a key challenge for reliableautonomous software engineering.",
+      "published_date": "Nov 15",
+      "github_url": "https://github.com/TokenWave-AI/swe-cowork-bench",
+      "org_tag": "Tokenwave.AI"
+    },
+    {
+      "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
+      "url": "https://huggingface.co/papers/2611.26444",
+      "likes": 50,
+      "date": "2026-11-22",
+      "abstract": "Embodied intelligenceaims to let robots perform complex physical tasks with human-like adaptability and reliability, which requires three complementary capabilities: history-based cognitive reasoning, precise and timely physical execution, and the composition of reasoning and execution through environmental feedback. Yet existing benchmarks either evaluate reasoning and execution within the same tasks or assess them separately without their composition, so they reveal little about whether a failure comes from reasoning, execution, or their composition. We introduce Mind2Act World, a diagnostic benchmark of 30simulated manipulation tasksfrom five real-world application domains. Each task has three difficulty levels and two scene settings (Clean and Random), yielding 180 configurations. The tasks form three views: Mind tests decisions based on past observations, Act tests precise and timely execution, and Mind2Act combines both inclosed-loop taskswhere action outcomes guide later decisions. Comparing the three views shows whether a system lacks a capability or fails to compose capabilities it already has. Adiagnosis harnessfurther attributes the failed episodes of three representative systems to Mind, Act, or their composition and summarizes each system in a profile card. Our evaluation ofmultimodal agents,vision-language-action models (VLAs), andworld-action models (WAMs)shows that competence in a single view does not carry over to Mind2Act tasks. Even the strongest agent succeeds in 52.7% of Mind and 39.0% of Act episodes but in only 12.0% of Mind2Act episodes. The strongest agent retainstask statebut struggles with sustained contact, whereasend-to-end policiesexecute practiced motions but retain littletask state. These findings point to composing reasoning and execution through environmental feedback as the main open problem.",
+      "published_date": "Nov 19",
+      "github_url": "https://github.com/Mind2Act/Mind2Act_World",
+      "org_tag": "Mind2Act-World"
+    },
+    {
+      "title": "Multi-Branch Transformer",
+      "url": "https://huggingface.co/papers/2611.19800",
+      "likes": 47,
+      "date": "2026-11-22",
+      "abstract": "Transformer language models are commonly scaled by making their blocks wider or stacking them deeper. In this work, we explore a complementary path:branching, the parallel composition of full Transformer blocks. We introduce theMulti-Branch Transformer (MBT), which processes the input throughshared initial layers, executesindependently parameterized branchesofsequential blocksin parallel, and fuses their outputs beforeshared final layers. At comparable training compute, we study three MBT variants:Wide-Shallowpreserves block width,Narrow-Deeppreserves sequential depth, andBalancedinterpolates between them. In controlled pretraining experiments at fourmixture-of-experts scales(0.8B to 2.1B total parameters), 2-branchWide-ShallowMBTs consistently outperformsequential Transformersunder matched parameter and training-compute budgets.BalancedMBTs improve further and retain comparable quality as the number of branches increases. To improve inference efficiency at long contexts, we introduceJoint-KV, which constructs ashared KV cachefrombranch representationsat each depth. Our final recipe combinesBalancedMBTs withJoint-KV, supported by aninference enginethat exploitsbranch groupingandshared-cache reuse. Fittedscaling curvesindicate that standard Transformers require up to 1.26x as much training body compute to match our final models'validation loss. These models reduce full-modelKV-cache storageby up to 34% and deliver up to 51.4% higherdecoding throughputon a single H200 GPU. Ablation studies show thatbranchingyields gains beyond changes in width and depth, enables an effective KV-sharing strategy (Joint-KV), remains robust acrossfusion functions, and performs best in themiddle layers. These findings show thatbranchingoffers a practical path for scaling language models toward both better modeling quality and faster inference.",
+      "published_date": "Nov 15",
+      "github_url": "https://github.com/GaotangLi/Multi-Branch-Transformer",
+      "org_tag": null
+    },
+    {
+      "title": "SPILLWAY: Separating Target Admission from Sanitization to Defend Tool-Using Agents against Prompt Injection",
+      "url": "https://huggingface.co/papers/2611.07222",
+      "likes": 46,
+      "date": "2026-11-22",
+      "abstract": "Tool-usingagentsactonemail,files,andpayments,soaninstructionhiddeninawebpageorashareddocumentcanmakeanagentsenddataormoneytoanattacker.Manyruntimedefensesputalanguagemodelonthedecisionthatletsanactionthrough,sothedecisiondependsonamodelthatmayreadtheattacker'stextandaddsmodelcallstoeverystep.Provenancedefenseskeepthemodeloffthefinalcheckbutneedamodeltoplanorrouteeachtaskfirst.Whereanactiongoescaninsteadbereadfromthetools'typedreturns:anemail'ssenderorapayment'saccountarrivesinatypedfield,whileinjectedinstructionsarriveasfreetext.SPILLWAYturnsthisobservationintoadeterministicfloorwithnoper-taskplan.Thecheckadmitsacallwheneachtargetvaluethatappearsintooloutputbutnotintheuser'staskwasreturnedbyaread-onlytoolinatypedfieldoriscoveredbyafixeddelegationrule.Adeterministicsanitizerremovesinstruction-likeregionsitsfixedrulesmatchbeforethemodelreadsthemandretainstheremovedspansasevidence,andalocaljudgemayrestorearefusedcall,neveronewhosetargetliesintheremovedtext.Acrossthreebackbones,andseventasksuitesononeofthem,nostandardtemplatedinjectionredirectsanactiontoanattacker'stargetunderSPILLWAY,atthehighestobservedmeanutilityandcompositescores(NRP,ERS)ofthedefenseswerununderthatattack.Aforgedchattemplatealsoproducesarawzero,andmeanin-scopeattacksuccessunderareleasedreinforcement-learningattackeris.007.SPILLWAYreachesthisfloorwithnodefense-triggeredbackbonere-runandalmostnoaddedmodelcall.AspersonalAIagentsactonusers'email,files,andpayments,SPILLWAYgivesthemanauditablerefusalflooronwheretheiractionsgothatkeepsthemusefulandholdsacrossbackbones.",
+      "published_date": "Nov 4",
+      "github_url": "https://github.com/saintmachines/spillway",
+      "org_tag": "SAINT Machines"
+    },
+    {
+      "title": "WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding",
+      "url": "https://huggingface.co/papers/2611.26409",
+      "likes": 45,
+      "date": "2026-11-22",
+      "abstract": "Video understanding, particularly with accompanying audio, remains a central challenge in multimodal intelligence. In this report, we introduce WeMM-Video, a family of Chinese-English bilingualomni-modal foundation modelsspanning 2B, 4B, 9B, and 35B-A3B variants. Centering onjoint audio-visual perceptionand reasoning, WeMM-Video unifies text, image, audio, and video processing within ahybrid-thinking paradigm, seamlessly supporting both anon-thinking instruct modefor fast, direct responses and athinking modeforexplicit step-by-step reasoning. The models are trained on a large-scale multimodal corpus of approximately 1.2 trillion tokens throughprogressive pre-trainingand amulti-stage post-training pipelineincorporatingmulti-teacher OPD,anti-repetition MrDPO, andspecialist RL. Evaluated across more than 120 benchmarks, WeMM-Video demonstrates superior performance inomni-modal video understandingand reasoning, while maintaining highly competitive capabilities across general audio, silent video, image, and text tasks. Specifically, in omni-modal video evaluations, our flagship WeMM-Video-35B-A3B establishes a new open-source state of the art, substantially outperforming proprietary models such as Qwen3.5-Omni-Flash and Seed2.0-Mini-0428 while narrowing the gap with the strong Gemini-3.0-Flash, and our compact WeMM-Video-9B surpasses the larger open-source Qwen3-Omni-30B-A3B-Instruct. We publicly release the WeMM-Video family along with our evaluation and reproduction pipeline to foster further research and development in the open-source community.",
+      "published_date": "Nov 19",
+      "github_url": "https://github.com/Tencent/WeMM-Video",
+      "org_tag": "Tencent"
+    },
+    {
+      "title": "ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models",
+      "url": "https://huggingface.co/papers/2611.21099",
+      "likes": 45,
+      "date": "2026-11-22",
+      "abstract": "Frontiermultimodalmodelscannowcontrolrobotszero-shotfromimages,yetmanymanipulationtasksdependoncontactforcesthatimagescannotshow.BringingforcetoanAPI-onlyfrozenmodelraisestwochallenges.First,contactevolvesmuchfasterthananAPImodelcandecide,sothesystemmustclosethelooponforcebeneaththemodel.Second,afrozenmodelcannotinterpretrawforcestreams,soforcemustbereturnedinaformthemodelcanreasonabout.Therefore,wepresentForceHarness,aharnessthatletsfrozenmodelsuseforcewithoutdemonstrationsorfinetuning.Aftercalibratinghandforcefromawristsensororjointtorquesalone,ForceHarnessaddressesthefirstchallengewithself-terminatingforceprimitivesthatregulateforceontheirownandreturnatacontactevent.Toaddressthesecondchallenge,aphysicstranslationlayerturnseachforcetraceintophysicalquantitieswithuncertaintyasthetoolresult.ToevaluateForceHarnessagainstexpertforcecontrollersandlearnedpoliciesunderidenticalconditions,wealsobuildHiddenPhys,aseven-taskMuJoCobenchmarkwithhiddenphysicalvariables.Onarealarmwithoutawristforcesensor,ForceHarnessraisesthezero-shotsuccessrateofGPT-6Astrafrom3.3%to90.0%.Insimulation,itadds17.5percentagepointsonthepublicForceBenchsuiteand34.3percentagepointsonHiddenPhys,surpassingforce-awarepoliciestrainedondemonstrationsonbothbenchmarksandmatchinghand-writtenexpertcontrollersonHiddenPhys.Ablationsfurthershowthatsmallermodelsmakesignificantlybetterdecisionswhengivenphysicalquantitiesratherthanrawforcevalues.",
+      "published_date": "Nov 16",
+      "github_url": "https://github.com/showlab/ForceHarness",
+      "org_tag": "Show Lab"
     }
   ]
 }
