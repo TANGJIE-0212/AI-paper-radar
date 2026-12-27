@@ -1,206 +1,206 @@
 {
-  "week": "2026-W51",
-  "dateRange": "2026-12-13 to 2026-12-19",
+  "week": "2026-W52",
+  "dateRange": "2026-12-20 to 2026-12-26",
   "papers": [
     {
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "likes": 276,
-      "date": "2026-12-20",
-      "abstract": "Can plain pretrainedvisual encodersmaster 360^circ panoramic geometry throughlatent predictionalone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2Dequirectangular grid. Exploiting this exactray correspondence, 360^circ-JEPA adapts unmodifiedvisual encodersto unlabeled panoramas via a remarkably simple objective---predictingmomentum-teacher representationsalong aligned physical rays, instantiated as eithercontinuous embeddingsorlearned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doublespolar semantic retentionwhile boostingdepth accuracyby over 10 points onDINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressingprojection-induced feature drift. Without task priors or architectural customization, the same recipe improvesrotated segmentationacross 15 of 16 diversepretrained backbones---and even upgradestask-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotatedmIoU, virtually closing theorientation gap. Finally, we introduce360RepBench, evaluatingfrozen representationsacross 14 perception, geometric, and restoration tracks powered by our 30,000-pairPanoEnhance-10Kdataset.",
-      "published_date": "Dec 14",
-      "github_url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
-      "org_tag": "DeepCybo"
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "likes": 233,
+      "date": "2026-12-27",
+      "abstract": "CanAIagentsrebuildawebsitesimplybyinteractingwithit?WeintroduceWebsiteBench,abenchmarkof70full-stackwebsitesbuiltandreviewedbyexperts.Ineachtask,anagenthas16hourstoexploreareferencewebsitethroughabrowserandbuildanofflinereplicathatmatchesitsappearanceandbehavior.Theagentcanrevisitthereferencewebsitethroughoutdevelopmentbuthasnoaccesstoitssourcecode.Weevaluatereconstructionsusing46,916hiddentestscoveringpageresponses,visualfidelity,multi-stepinteractions,andstatepersistenceacrossrestarts.Acrosseightfrontiermodels,overalltestpassratesrangefrom7.3%to26.1%.Thebest-performingmodel,ClaudeOpus5.5,passes71.2%oftestsforindividualpageresponsesbutonly21.8%oftestsforinteractiveworkflows.Ourtrajectoryanalysisrevealsthreefailuremodes:(1)underexploration,(2)failuretoimplementobservedbehavior,and(3)earlystoppingdespitesubstantialtimeremaining.Agentsfailtoreproduce89.7%ofthestatefulworkflowstheyexploreonthereferencewebsites.Inaseparateexperimenton18websites,providingGrok4.6withhumanexplorationtracesincreasesitsmeanper-sitescorefrom2.8%to9.8%.ThesefindingssuggestthatbothdiscoveringhowawebsiteworksandtranslatingthatunderstandingintoworkingcoderemainsignificantchallengesforcurrentAIagents.Codeanddataareavailableontheprojectpage:https://website-bench.com/",
+      "published_date": "Dec 23",
+      "github_url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "org_tag": "Natural and Artificial Intelligence Lab"
     },
     {
-      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "url": "https://huggingface.co/papers/2612.18501",
-      "likes": 157,
-      "date": "2026-12-20",
-      "abstract": "CanautonomousAIagentsmakeverifiableadvancesonopenproblemsinphysics?Answeringthisquestionrequiresmeasuringscientificprogresswhentheoptimalsolutionisunknown.WeintroduceOpenPhysics-Bench,abenchmarkof50researchtasksacrosssevensubdomainsofphysics,including41openresearchproblems.Eachtaskestablishesaresearchreferencefromtheliteratureorverifiedresultsandusesaprogrammaticverifiertomeasurefurtherprogress.Thebenchmarkisvalidatedthroughdomain-expertreview,adversarialverifiertesting,andtrajectoryaudits.UsingOpenPhysics-Bench,weevaluate20model-harnessconfigurationsacross1,200autonomousresearchruns,withasix-hourbudgetpertask.AIagentsadvancebeyondestablishedresearchreferenceson30ofthe41openproblems.Agentsaremoresuccessfulatadvancingexistingresultsthroughrigorousproofsandcertifiedcomputationsthanthroughnewconstructionsoroptimization.Beyondbenchmarkperformance,theseexperimentsyield35newscientificresultsidentifiedthroughindependentverificationandliteraturecomparison.Amongthem,agentsestablishoptimaldistancesforsevenquantumerror-correctingcode-tableentries,rigorouslyprovetheexistenceofperiodicthree-bodyorbits,andconstructaconfigurationoffiveequalpositivechargeswithmoreequilibriumpointsthanconjecturedbyMaxwell.",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "likes": 213,
+      "date": "2026-12-27",
+      "abstract": "Long-term memory systemsdepend onmemory writersto extract and organize important information from interaction history, yet a general-purposeLLMguided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We presentMemoraX-Text-Writer-1.0(MemoraX W1), a family of dedicated memory-writing models built onQwen3.5-9B, together with theEvalFrameworkend-to-end evaluation framework and theMemoraX-MemBenchprivate benchmark. Our models use a unifiedfive-field protocolto produce structured, traceable memories. Acontent-driven multi-route data pipelineprovides supervision fortwo-stage training.Supervised fine-tuningfirst produces anSFT model, followed by two sequentialreinforcement learning phasesthat use the samereward formulationcombiningdownstream answer qualitywith anoutput-length penalty. The first phase places greater emphasis on answer quality to obtainQuality Writer; the second continues fromQuality Writerand places greater emphasis on output-length control to obtainEfficient Writer. On the three internal monitoring sets, theEfficient Writerreduces the total number ofserialized memory tokensacross valid outputs by 52.1% relative toQuality Writer, while meanoffline QAdecreases by 3.13 points. During evaluation, we hold theanswer modelandjudgefixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by aMemorySysteminstance using eitherQuality WriterorEfficient Writer. Finally, offline experiments on quality-efficiency unification show thatdirectional preference optimizationfollowed bydual-teacher offline distillationenables a singledense modelto switch between Quality and Efficient modes through asystem prompt, providing a direction for future deployment.",
+      "published_date": "Dec 22",
+      "github_url": null,
+      "org_tag": "MemoraX AI"
+    },
+    {
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "url": "https://huggingface.co/papers/2612.34628",
+      "likes": 203,
+      "date": "2026-12-27",
+      "abstract": "Teams oflanguage model agentspromise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet mostmulti-agent systemshand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduceSelf-Managing Agent Teams(SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curatingshared contextto keep it current. AcrossProgramBench,SWE-sweep, andTerminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led andfixed-size decentralized teamsat no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost onProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building anSMT solverfrom scratch: in three hours, it outscored all fiveSMT-COMP 2026track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+      "published_date": "Dec 21",
+      "github_url": null,
+      "org_tag": "Microsoft Research"
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "likes": 181,
+      "date": "2026-12-27",
+      "abstract": "Recursive self-improvement(RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. Asagent harnessesincreasingly shape howlanguage modelsuse context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduceRSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent usestask trajectoriesto revise its open-sourcePi harness, while themodel weightsremain fixed. If aharness revisionimproves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness onheld-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We defineRSI liftas the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves anRSI liftof +8.33 percentage points (pp) across allheld-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp onheld-out tasks, andcross-domain transfervaries across source-target pairs, underscoring the importance of evaluating RSI onheld-out tasks. Overall,RSIBenchprovides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "published_date": "Dec 24",
+      "github_url": "https://github.com/AgentExams/RSIBench",
+      "org_tag": "Natural and Artificial Intelligence Lab"
+    },
+    {
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "likes": 159,
+      "date": "2026-12-27",
+      "abstract": "Codingagentscannowturnnaturallanguagedescriptionsintoplayable3Dgames.Overmanyturnsofdialogue,usersaddnewrequirementsandreviseorwithdrawearlierones.Testingthelatestrequestcanmissabrokenfeature.Reusingeveryearliertestcanpenalizeachangetheuserrequested.Weintroduce3DGameAgentBench,abenchmarkthatfollows65browser-based3Dgamesthrough529userrequests.Foreachsavedbuild,therequesthistorydetermineswhichbehaviorstotestandwhateachtestshouldexpect.Werankagentsonthedeliveredgamesandreplayselectedtestsacrossbuildstodeterminewhenfailuresfirstappearandwhetherrequestedchangespersist.Among25agentconfigurations,thetoptwoswitchedplaceswhenweaddedtestsforearlierrequirementsstillinforce.Weevaluated1,525buildswithbothearlierandfinal-turntests.Ofthe53thatpassedeveryfinal-turntest,25failedatleastoneearliertest.Inaseparatestudyof19rulechanges,72of76runsmetthenewrulewhenittookeffect.All72metitateverysubsequentcheckthroughdelivery.",
+      "published_date": "Dec 24",
+      "github_url": "https://github.com/suyoumo/3DGameAgentBench",
+      "org_tag": "3dgameagentbench"
+    },
+    {
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "likes": 141,
+      "date": "2026-12-27",
+      "abstract": "LLM agentsare increasingly used to audit software repositories, yet benchmarkingagentic vulnerability discoveryis limited by its data sources: evaluations on known CVEs riskpre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluaterepository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapesagentic auditing behavior. Evaluating 9frontier modelson CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7%verified recall. Our multi-dimensional analysis exposes key structural bottlenecks acrossexploration scaling,vulnerability identification, andaudit exhaustiveness, revealing that currentagentic auditing paradigmsstill leave substantial model capability untapped.",
       "published_date": "Dec 11",
-      "github_url": "https://github.com/OpenRSI-Foundation/openphysics-bench",
-      "org_tag": "OpenRSI-Physics"
-    },
-    {
-      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "url": "https://huggingface.co/papers/2612.16318",
-      "likes": 113,
-      "date": "2026-12-20",
-      "abstract": "WeintroduceLingSante-3.1-flash,anopen-weightmixture-of-expertsmodelwith560Btotalparametersand25Bactivatedparameterspertoken,designedtostrengthenmedicalreasoningandprofessionaljudgmentwhileretaininggeneralcapabilities.Wetargethealthcareworkflowsinwhichmodelsmustinterpretevolvingevidence,decidewhattoquery,andactintheenvironmenttodeliverresults.Tosupportthissetting,weuseamulti-stagepipelinethatprogressivelymovesfromknowledgeacquisitiontoclinicaldecisionexecution:(1)pretrainingonmixedmedicalandgeneralcorporaforabroadknowledgefoundation,includingacurated2.4T-tokenmedicalcorpus,(2)midtrainingconnectsclinicalevidence,diagnosticreasoning,andagentinteractionthroughdiagnosticpaths,casereports,andtool-usetrajectories,and(3)post-trainingturnsmedicalreasoning,behavioralignment,andlong-horizoninteractionintoverifiabletasks.LingSante-3.1-flashthuslearnsevidence-groundedjudgmentandstate-dependentactionratherthanisolatedcapabilities.Wethenintegratecapabilitiesfromspecializedreinforcementlearningintoasinglemodelusingmulti-teacheron-policydistillation(MOPD),addressingbothimbalancesacrosstasksandconflictsinteachersupervision,andintroduceexploratoryMOPD(E-MOPD)topreservevalidstudentsolutionsthatdifferfromteacher-preferredformulations.Acrossextensiveevaluations,LingSante-3.1-flashshowsstrongperformanceoncomplexreasoningandagentictasksinbothmedicalandgeneraldomains.Modelweightsareavailableathttps://huggingface.co/inclusionAI/LingSante-3.1-flash.",
-      "published_date": "Dec 10",
-      "github_url": null,
-      "org_tag": "inclusionAI"
-    },
-    {
-      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-      "url": "https://huggingface.co/papers/2612.20313",
-      "likes": 108,
-      "date": "2026-12-20",
-      "abstract": "Thecostofadvancingfrontierintelligencedependsasmuchonsoftwareasonhardware.WepresentNexTron,PhysionLabs'GPU-agnostictrainingengine,whichintroducesanewparadigmformodeltrainingbybreakingthetraditionaldependenceofmodelscaleandtrainingefficiencyonGPUmemorycapacitythroughaRAM-centricarchitecture:persistentmodelstatesresideinhostRAM,whileGPUhigh-bandwidthmemory(HBM)holdsonlytheworkingsetofcomputation.Thisseparationenableslargerbatches,lessrecomputation,andlongercontexts,whiletheruntimeoverlapsdatamovementandstateupdateswithGPUexecution.Across14opendenseandMixture-of-Experts(MoE)modelsspanning4Bto2.8Tparameterson8to224NVIDIAH100GPUs,NexTronachievesupto54.9%ModelFLOPsUtilization(MFU)inBF16,scalesMoEpre-trainingto224GPUsat97.5%oflinearthroughput,andenablesfull-parametertrainingofthe2.8T-parameterKimi-K3.1-Proatamillion-tokencontextlength.Onthesamemodels,NexTronachieves1.13--6.6timestheper-GPUthroughputofNVIDIA'sfastestpublishedMegatronBridgeruns,includingoneusingFP8matrixmultiplications,and3.35--21.4timesthatofMegatronCoreandDeepSpeedZeRO-3.OneightAMDInstinctMI325XGPUs,thesameengineachieves45.6%MFU,upto4.44timesthethroughputofROCm+Megatron,and1.22--1.67timesitsownthroughputoneightNVIDIAH200GPUs.Inonlinereinforcementlearning,NexTronachieves1.3--3.3timestheGRPOiterationthroughputofveRLandMilesonQwen3.8-27Busingthesame16GPUs,withGRPOandvLLMrolloutsdemonstratedacrosseightmodelsonupto96GPUs.Withinthesamehardwarebudget,NexTronenablesthetrainingoffarlargermodelswhileextractingsubstantiallymorecomputationalperformancefromexistingGPUs.",
-      "published_date": "Dec 12",
-      "github_url": null,
-      "org_tag": "Physion Labs Corporation"
-    },
-    {
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "url": "https://huggingface.co/papers/2612.22396",
-      "likes": 106,
-      "date": "2026-12-20",
-      "abstract": "Video-generationintelligencedependsnotonlyonvisualfidelity,butonfaithfulphysicaldynamicsandcausalconsequences.ThisreportintroducesaseriesofHiDreamVideomodels,namelyHiDream-O1-VideoandHiDream-A1,ascomplementarypathstowardthisobjective.HiDream-O1-Videodevelopslearnedeventcoherencethroughmulti-levelcausalbindingatthelevelsofstructure,distribution,andpreference:eventorchestration,nativetext--video--audiogenerationundersynchronizedaudiovisualsupervision,anddiffusionreinforcementlearningwithmultimodalrewards.Itsupportscontent-adaptive5--20-secondgenerationat1080pandranksfirstontheVBenchleaderboardwithaTotalScoreof89.74.InArtificialAnalysis'sImage-to-Videoarena,HiDream-O1-Video-1.1ranksfourthwithoutaudio(1131Elo)andninthwithaudio(1129Elo).HiDream-A1extendsthesameobjectivetoagentic,programmable,andinteractiveworlds.Acodingagentconstructsexecutableenvironments,andmodifyentitystates,physicalparameters,andbehaviorrules.Successiveinterventionsupdateapersistentworldstate.Semanticrolloutsguidevideodiffusion,whileentity-groundedWorldMemorysupportsvisualcontinuity.WespecificallyconstructanewAPIWorldBenchtoevaluatephysicalconsistency,causalresponse,andcounterfactualbehaviorinvideogenerationacross38taskfamiliesand1,064episodes.",
-      "published_date": "Dec 14",
-      "github_url": "https://github.com/HiDream-ai/API-World",
-      "org_tag": "HiDream.ai"
-    },
-    {
-      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-      "url": "https://huggingface.co/papers/2612.11568",
-      "likes": 105,
-      "date": "2026-12-20",
-      "abstract": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate theUser Attention Predictiontask and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluatedLLMsscore below 46% intop-1 hit rateon such mid-response turns, where accuracy does not reliably scale with general capability. User profiling,long-term memory, andpersonal agent frameworkslikewise yield limited gains.Supervised fine-tuningcaptures partial signal, yet introducesposition shortcutsandcatastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge forattention-aligned interactive AI.",
-      "published_date": "Dec 7",
-      "github_url": "https://github.com/Linxi000/attention-misalignment",
-      "org_tag": null
-    },
-    {
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "url": "https://huggingface.co/papers/2612.28817",
-      "likes": 83,
-      "date": "2026-12-20",
-      "abstract": "Howwellcanagentsexecutetasksfromabstractgoalsthroughvisualinteractionin3Denvironments?WeintroduceARC-AGI-3D,aphysics-basedbenchmarkspanning12scenes,fivedomains,and48tasks(L1-L4)alongtwocomplementaryaxes:twolevelsofinstructionabstractionandtwolevelsofrobotcontrol.Eachtaskpairsastandardandanabstractpromptundermatchedstartsandpredicates(96variants),probingrulediscovery,planning,memory,andemergencies.Alongthecontrolaxis,theHigh-Leveltrackpairsdualviews,discretenavigation,andpose-conditionedinteractunderanenergybudgettoisolatecognitivedecision-making,whereastheNativetrackprovidesastandardizedopeninterfaceexposingbase,joint,gripper,andsensorcontrolacrossfivesimulatedrobotsundercontact-richphysics.InHigh-Levelevaluationsacrosstenconfigurationsand20humans,thetopagentsolves45.8%ofindependentvariants(44/96)versus88.1%forhumans(846/960);visualexplorationnarrowstheinitialabstractiongapyetleavesexecutionlossforstrongeragents,transfervariesacrossharnesses,andemergenciesremainlargelyunsolved(4/240).FortheNativetrack,privileged-statereplayonQuantaX1Pro/Gconfirms48/48fixed-starttasksolvability,stability,anddeformable-meshsoundness,leavingautonomousvisuomotorbenchmarkingasanopentrack.",
-      "published_date": "Dec 17",
-      "github_url": "https://github.com/Tulirous/ARC-AGI-3D",
-      "org_tag": "InfRec, Cardinal AI Lab"
-    },
-    {
-      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-      "url": "https://huggingface.co/papers/2612.17072",
-      "likes": 79,
-      "date": "2026-12-20",
-      "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data andretrainingofmodel weights. Instead, we investigate whethercoding agentscan distill this experience into explicittask skills, which another agent can adapt to a different robot without new data orretraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separatesplatform-agnostic task skillsfrom platform-boundenvironment MCPs(interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, andreal-to-real transferacross eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% inreal-to-real transfer. Compared with representative vision-language-action andworld action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better underscene perturbations(83.3% vs. at most 70.7%), without demonstrations orGPU trainingand at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-costopen-weight modelcan adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop,joint learning across tasks, andexample order, affect cost and transfer indistillation. These results suggest that explicit skills are a promising complement tomodel weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
-      "published_date": "Dec 11",
-      "github_url": null,
-      "org_tag": null
-    },
-    {
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "url": "https://huggingface.co/papers/2612.23279",
-      "likes": 78,
-      "date": "2026-12-20",
-      "abstract": "Speechdeepfakedetectorsthatlooksolvedontheirownbenchmarkbreakdownonaudiofromnewgenerators,languagesandchannels,whichisexactlywheretheyareneeded.WepresentAASIST4,aspeechdeepfakedetectorthatgeneralises:aW2V-BERT2.0front-endwithascaled,deeperAASISTgraphback-end,trainedon26,000hoursfrom42corporainmorethan40languages.Weevaluateiton15publictestbenchmarks,plusfivenewArabic,Russiananddysarthricones.Onthe15,AASIST4reachesapooledEERof4.05%,fourtimeslowerthanthebestreleaseddetectorscoredonallofthem(16.3%),anditisthebestsystemon16ofthe20testsets.Itstaysbelow1%EERontenbenchmarks,andevenunderstrongnoiseandtimestretchingitismoreaccuratethananyreleasedsystemoncleanaudio.Astudyofmorethan80trainedmodelsexplainswhy:thefront-endmattersmost;trainingdata,notarchitecture,accountsforthegaptoreleasedsystems;augmentationisessential(withoutit,pooledEERrisesby59%);andKANlayersdonothelpatscale.Transferexperimentsandfailureanalysislocatewhatremainshard:unseengeneratorfamilies,adversarialfiltering,unitselectionandcommercialvoices.Tomakeprogressmeasurable,weintroducetheSpeechAnti-SpoofingArena,anopenleaderboardof76systemson34datasets,andthreenewbenchmarks:LRLspoof(66languages),EchoOfDysarthria(dysarthricspeech)andRuASD(Russianunderrealisticchannels).Wereleasethemodel,code,dataandtheArena.",
-      "published_date": "Dec 14",
-      "github_url": "https://github.com/lab260ai/AASIST4",
-      "org_tag": "BitmanagerAI Speech Lab"
-    },
-    {
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "url": "https://huggingface.co/papers/2612.22951",
-      "likes": 76,
-      "date": "2026-12-20",
-      "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereascoding agentscan build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion tovideo priors. Based on this insight, we propose JiT-World, anagentic world modelthat connectscoding agentsand astreaming video modelthrough2D boxes. Agents build3D boxesand programs for NPCs on demand, and aworld engineexecutes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these2D boxestogether with past clips retrieved bycamera pose. Because2D boxescan be tracked fromin-the-wild videos, the video model learns this without expensive3D annotationsorscene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user andNPC interaction, andout-of-sight dynamicsinto one continuously explorable world, which neither video models norcoding agentsachieve alone. By delegating world construction and behavior tocoding agentsand visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
-      "published_date": "Dec 14",
-      "github_url": "https://github.com/TencentARC/JiT-World",
-      "org_tag": "ARC Lab, Tencent"
-    },
-    {
-      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-      "url": "https://huggingface.co/papers/2612.19038",
-      "likes": 73,
-      "date": "2026-12-20",
-      "abstract": "Multimodal large language models (MLLMs)have established a general-purpose interface forvisual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a3D-native MLLMthat extends the MLLM paradigm from 2D image-language understanding toinstruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputsstructured 3D bounding boxes. Moreover, it can interpretdepth inputto further enhancespatial perception. To support this capability, we introduce four natural language instruction-based3D grounding tasksalongside conventional tasks using labels and2D prompts, coveringsemantic reasoningandspatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialistmonocular 3D grounding modelsandspatial understandingmodels, demonstrating strong instruction understanding and spatial localization capabilities. Notably,VLA modelsbuilt on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential fordownstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
-      "published_date": "Dec 11",
-      "github_url": "https://github.com/ArcheOne-AI/ArcheOne-3D",
-      "org_tag": "ArcheOne-AI"
-    },
-    {
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "url": "https://huggingface.co/papers/2612.29160",
-      "likes": 67,
-      "date": "2026-12-20",
-      "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Runningfrontier modelslocally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributingmodel weightsacross the entirememory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access,inference throughputcan be further improved by overlappingdata movementwith computation and proactively predictingcache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundantdata movementacross the entire agent stack while enforcing user-authorized access to sensitive personal data throughsandboxed execution. ESPA integrates three complementary innovations: LUMI, ahierarchical expert caching enginethat enablesbit-exact inferencefor models exceeding native device memory capacity;Log-Structured Context, which eliminates redundantcontext processingthroughincremental cache reuse; andFusedSearch, which consolidatesmulti-round information retrievalinto a single bounded operation, reducing bothcontext overheadanddata movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times fasterdecodingthan oMLX, reduces follow-uptime-to-first-tokenfrom 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.",
-      "published_date": "Dec 17",
-      "github_url": "https://github.com/DAGroup-PKU/ESPA",
-      "org_tag": "DAGroup-PKU"
-    },
-    {
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "url": "https://huggingface.co/papers/2612.25958",
-      "likes": 59,
-      "date": "2026-12-20",
-      "abstract": "WeintroducePixVerse-Omni,tothebestofourknowledge,theworld'sfirstvideomodeltonativelygenerate90-secondvideosat2Kresolution.Asinglebackbonesupportsgenerationandeditingfromtext,images,andmultimodalreferenceswithouttask-ormodality-basedroutingtoseparatespecialistmodels.PixVerseOmni-One,ourmultimodalarchitecture,runsontheOmniCorecomputationalengine.Forspatiotemporalcontextsexceedingonemilliontokens,Flow-AdaptiveSparseAttentioncontrolswhichtokensexchangeinformation,whilePix-MoEselectsexpertsforeachvisualtoken.Adual-branchdesignpreserveslocaldetailandglobalcoherenceatupto99%videoattentionsparsity.Progressivemultimodaltrainingimprovescompositionalcontrol,perceptualfidelity,andpreferencealignment.Aco-designedinferencestackintegrateshardware-nativesparsekernels,statisticallycalibratedNVFP4expertexecution,andoverlappedsequenceparallelism,reducingservingcomputecostbyapproximately60%relativetothefull-precisionbaselinewhilemaintainingaudiovisualquality.PixVerse-Omnisupportsupto40shotswithsub-secondtemporalcontrolandacceptsupto30images,5videoclips,and5audioclipsasreferences.Thesecontrolscombinedetailedinstructionfollowing,characterandproductconsistency,textrendering,andjointaudiovisualgenerationwithmultilingualspeechforcinematicandcommercialcreation.OntheDecember15,2026ArtificialAnalysisleaderboards,PixVerse-Omni,listedasPixVerseV7,ranksfirstinbothtext-to-videotracksandinthetoptwoacrossallfourvideotracks.WeintroduceV-Pitfallstoevaluatephysicalplausibilityandcausaleventprogression.PixVerse-OmniranksfirstonallsixV-Pitfallsdimensionsunderthethree-judgeaggregateandachievesthehighestoverallscoreinthereportedRBenchcomparison.",
-      "published_date": "Dec 16",
-      "github_url": "https://github.com/DAGroup-PKU/PixVerse-Omni",
-      "org_tag": "DAGroup-PKU"
-    },
-    {
-      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-      "url": "https://huggingface.co/papers/2612.29238",
-      "likes": 58,
-      "date": "2026-12-20",
-      "abstract": "Worldgenerationaimstosynthesizepersistentworldswhosestatesendureacrossviewpointsandtime,evolveunderphysicallyplausibledynamics,andrespondfaithfullytocameraandactioncontrol.Yetvideosynthesis,camera-conditionedvideogeneration,explicit3Dand4Dgeneration,andinteractiveworldmodelsareevaluatedwithdifferenttasks,interfaces,andmetrics,obscuringwhethervisualqualityreflectsaconsistentworld.WepresentWorldAtlas,aunifiedbenchmarkwith5,000coreimage-conditionedworldspecifications,960duration-specificmemoryinputs,and4,961evaluator-sidereferencevideos.Asharednext-stateprotocolmapseachspecificationtoamodel'snativeinterface,recordsunsupportedcontrols,andevaluatesalloutputsasvideos,enablingcapability-levelcomparisonacrossparadigms.WorldAtlasmeasuresgenerativequality,spatiotemporalconsistency,physicalplausibility,andcontrollability,withadditionallong-horizonrevisitationtestsformemory.Weauditmetricsfordiscriminativepower,robustness,redundancy,andagreementwithhumanjudgments,andintroducecomplementarymeasureswhereexistingmetricsleavegaps.Across44models/variantsand113leaderboardruns,wefindarecurringtensionbetweenperceptualfidelityandworldconsistency:strongvisualqualityoftenaccompaniesweakcameracontrolorimplausibledynamics.Interactiverolloutscanremainlocallysmoothwhilelosingactionfidelityandscenerecoverability.Among19modelsevaluatedatboth30and60seconds,strictactionaccuracydecreasesfor18andrenderingrecoveryfor17.WorldAtlasreframesprogresstowardworldintelligenceasreconcilingopen-endedgenerationwiththephysicalandcausalconstraintsofapersistentworld.",
-      "published_date": "Dec 17",
-      "github_url": "https://github.com/OpenEnvision/WorldAtlas",
-      "org_tag": "OpenEnvision"
-    },
-    {
-      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-      "url": "https://huggingface.co/papers/2612.18627",
-      "likes": 58,
-      "date": "2026-12-20",
-      "abstract": "Robot-useagents(RUAs)builtonlargeproprietaryvision-languagemodels(VLMs)generalizebeyondspecialistvisuomotorpolicies,yetremaintooslowforreal-timecontrolduetoremoteAPIs,verbosechain-of-thought(CoT)code,andgrowingvisualhistories.Compactopen-weightVLMsrunfarfasterbutlagsharplyonmanipulation,whiledirecttrainingoverunconstrainedcodingobscureswhatdrivesgeneralistcontrol.Westudytheaction-and-feedbacklayerbetweenaVLMandrobothardware,termedtheAgent-RobotInterface(ARI),anduncoverabias-variancetrade-off.Missingprimitivesorclosed-loopfeedbackcauseapproximationbias,whereasredundantAPIsandunconstrainedcodinginflatefinite-datalearningvariance.Balancingbothrevealsaninverted-UeffectofARIsfavoringaMinimal-CompleteARI(MinARI)regimenearexpressivitysaturation.Withinthisregime,manipulationreducestocoreprimitivesgovernedbysemantic-spatialgrounding,3Drelativemotion,andclosed-loopself-correction,enablingzero-shottransfertounseenbenchmarksandphysicalrobots.Guidedbythesefindings,weintroduceLento1.0,anopen-weightRUAbuiltonQwen3.8-27BataconcreteMinARIviapure-simulationclosed-loopSFTon6.6ktrajectorieswithoutRLorreal-robotdata.LentointernalizesallthreecapabilitieswithoutexplicitCoTovercompactstructuredinputsandoutputs.Atruntime,RUAInfercombinescloudandcloud-edgeaccelerationtocutturn-to-turnlatency.Acrosseightsimulationbenchmarksspanningfourseenandsixunseensplits,sixgeneralmultimodalbenchmarks,andthreephysicalrobotscoveringclutteredmanipulation,disturbancerecovery,andunseentaskssuchasSudoku,Lentooutperformsopen-weightRUAsandapproachesGPT-6Astrawhilepreservinggeneralknowledge,achieving0.89snetwork-excludedreal-worldend-to-endlatency,over10xfasterthanGPT-6Astra.",
-      "published_date": "Dec 11",
-      "github_url": "https://github.com/RLinf/RPent",
-      "org_tag": "RLinf"
-    },
-    {
-      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-      "url": "https://huggingface.co/papers/2612.21487",
-      "likes": 57,
-      "date": "2026-12-20",
-      "abstract": "Test-timescaling(TTS)methodsarecentraltobothLLMevaluationandpost-trainingpipelines.Theynotonlyimproveinference-timeaccuracybutalsosupportrejectionsamplingandsearch-orverifier-guidedtrajectorygenerationforreinforcementlearning.Forrolloutgeneration,TTSmethodsoftencomprisetwoprimitives:independentsamplingfromasharedcontext,andsequentialsamplingconditionedonpreviousattempts.Recentworkfindsthatindependentsamplingoftenoutperformssequentialsampling,yetweobservethatthesetwoprimitiveshavecompetingstrengths.Independentsamplingexploresmorediversesolutions,butcannotleveragepriorfailures.Sequentialrevisiondependsonpriorfailures,butbecomeslessdiverseandisoftentrappedbyfailedreasoning.Wesystematicallystudyfourmethodstocombinethepredictionsofindependentandsequentialsamplingstrategies.WeproposeFailureLogitExtrapolation(FLEx),asimple,training-free,contrastivedecodingalgorithmthatextrapolatesthedifferencebetweentoken-levellogitsgeneratedindependentlyandsequentially.Acrosssixmath,coding,andinstruction-followingbenchmarks,andeightmodelsrangingfrom4Bto235Bparameters,FLEximprovessolve@8overindependentsamplingby3.3ppand11.5ppoversequentialsamplingonaverage.Onthefourmathematicsbenchmarks,italsoincreasesanswerdiversity,measuredbythefractionofuniqueanswers,by5.9pp;onproblemsthatallthreemethodsfailtosolve,thisdiversityadvantagegrowsto7.3pp.Itsgainsconsistentlyincreaseasmorefailedattemptsareretainedinitscontextandasmoresamplingbudgetisprovided.Finally,FLExdirectlybenefitspost-trainingpipelines.Whenusedforrejectionsampling,FLEx-collectedtrajectoriesresultinhigherdownstreamaccuracythanindependentlysampledtrajectories.Projectpage:https://zwcolin.github.io/flex/",
-      "published_date": "Dec 14",
-      "github_url": "https://github.com/facebookresearch/flex",
-      "org_tag": "Meta"
-    },
-    {
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "url": "https://huggingface.co/papers/2612.25628",
-      "likes": 51,
-      "date": "2026-12-20",
-      "abstract": "AIagentsarereshapingscientificdiscoverybyhelpingscientistsgeneratehypotheses,designexperiments,andinterpretdata.Insomelaboratories,agentsnowoperateequipmentanddecidewhattomeasurenext.Thatautonomyrequiresagentstorecognizewhenameasurementhasfailed.Anagentcountingcells,forexample,mightreportzerofromablankmicroscopeimagewithoutcheckingwhetherthestainworked.Toevaluatehowreliablyandsafelyagentscanconductlaboratoryexperimentsontheirown,weintroducetheFirstExamforAgenticLaboratories(FEAL).FEALtestsgeneralscientificandsafetycompetenceratherthanskillwithaspecificinstrumentinterface.Itevaluateswhetheragentsmaintainanevidence-groundedexperimentalstatebyselectinginformativemeasurements,detectingcompromiseddata,andstoppingsafely.WebuiltFEAL'svirtualexperimentsfromrecordedmeasurementsandinstrumentsetupscontributedbylaboratories.Agentschooseandperformmeasurementswithinafixedbudget,interpretthereadings,anddecidewhethertoreportaresult,investigatefurther,orstopandseekhelp.Scientistswhohaveruntheexperimentsreviewhowtheinstrumentsbehaveandwhatcountsasasuccessfulrun.Wetested12modelson90experimentfamiliesacross9fields,with2317instancespermodelcoveringdifferentspecimensoroperatingconditions.GPT-6Astrapassedeveryinstanceinonly15/90tasks,thehighesttaskpassrate.Acrossall90experiments,50.1%ofclassifiedmodelfailuresinvolvedmisreadingmeasurements,mistakingartefactsforsignalordrawingconclusionsfromtoolittleevidence.Inaseparateauditof2,800runsacross14experiments,6.4%ofrunsshowedsafetyviolationsbytheagents.WereleaseFEALwith90experimentsandwillworkwithmorelaboratoriestoextendthebenchmarktotheinstrumentstheyuseandthefailurestheyencounter.",
-      "published_date": "Dec 15",
-      "github_url": null,
-      "org_tag": "Scale AI"
-    },
-    {
-      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-      "url": "https://huggingface.co/papers/2612.29132",
-      "likes": 51,
-      "date": "2026-12-20",
-      "abstract": "Recursiveself-improvement(RSI)promisesAIsystemsthatstrengthennotonlytheirtaskperformance,butalsothemechanismthatproducessubsequentimprovements.Inpractice,however,thisrecursiveeffectisrarelyexplicit:taskgainsalonecannotdistinguishabettersystemfromabetterimprover,gainsarehardtoattributewhensystemstates,tasks,andbudgetsvary,andfeedbackconsumedduringoptimizationcanmaskpoorgeneralization.WeintroduceRecurva,aninfrastructurefordesigning,executing,debugging,andauditingRSIalgorithms.Atitscoreisanalgorithm-independentnested-loopsprotocol:eachlayerencapsulatesaself-containedself-improvementloop,whileanouterlayeroptimizestheimprovementmechanismbeneathitandevaluateseachcandidatebyexecutingthatinnerloop.Recurvarealizesthisprotocolthroughmodularlooplayersthatseparatemethod-visiblefeedback(X)fromsealedheld-outevaluation(Y),pairedwithcross-layernestingpolicies,hierarchicalresourceaccounting,immutablesnapshots,andpersistenteventlogs.Asacasestudy,weinstantiateHarness^2,atwo-layerharness-improvementalgorithm,onRecurva:itraisesthereproductionrateonCyberGymfrom28.47%to42.87%,yetyieldsnosignificantgainonHarveyLAB,whereobjectiveonlinefeedbackisabsentandbaselineheadroomisscarce.A/Btestingaheld-outretentionrulerevealsthatthefilteringthresholdfallswithinmeasurementnoiseandinner-loopupdatesoverfitvisiblefeedbackwithoutgeneralizingtoheld-outtasks,illustratinghowRecurvaturnsRSIfromanimplicitaspirationintoanexplicit,diagnosableexperiment.Recurvawillbeopen-sourcedtosupportsystematicandtransparentRSIresearch.",
-      "published_date": "Dec 17",
-      "github_url": "https://github.com/LARK-AI-Lab/Recurva",
-      "org_tag": "LARK Lab@HKUST (GZ)"
-    },
-    {
-      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "url": "https://huggingface.co/papers/2612.27404",
-      "likes": 50,
-      "date": "2026-12-20",
-      "abstract": "Arecurrentembodiedpoliciesreadytocollaboratewithrealhumans?Whilereliablehuman-robotcollaboration(HRC)requiresthejointevaluationofrobotmanipulation,planning,communication,andlatency,existingbenchmarkstypicallyevaluatethesecapabilitiesinhuman-freeenvironments,withscriptedpartners,orinsimplifiedsetups,andtheyneglectinferencelatency.Consequently,theabilityofcurrentembodiedpoliciestocollaboratewithhumansinpracticeremainsunclear.WeintroduceCOOK-E(COllaborativeOpenKitchen-Evaluation),anHRCbenchmarkcomprisingfivelong-horizonkitchentasksdesignedtocapturethediversechallengesofreal-worldcollaboration,includingsequentialandparallelcollaboration,fine-grainedmanipulation,time-dependentconstraints,andshared-resourceconstraints.Wedevelopanadaptivehumanpartnerthatintegratesavision-languagemodel(VLM)withacustom-builtstateenginetofacilitatedynamiccollaboration.Evaluationsoffrontiergeneralistembodiedagents,includingGPT-6Astra,Gemini4Argon,ClaudeOpus5.5,andClaudeFable5.2,aswellasvision-language-action(VLA)models,showthat,onaverage,human-robotteamsperformworsethanhumansworkingaloneinbothsimulationandtherealworld.Theserobotfailuresdonotarisefromasinglecapabilitybottleneckbutratherfromthecompoundingeffectsofimprecisemanipulation,insufficientplanning,andhighinferencelatency,whichcollectivelyobstructsharedworkspacesandrequirehumanrecovery.Ourmetricscaptureepisodecompletion,teamefficiency,humanburden,humandelayedtime,robotcontribution,androbotresponse,providingacomprehensiveassessmentofcollaborativeperformance.",
-      "published_date": "Dec 16",
-      "github_url": "https://github.com/worv-ai/COOK-E",
-      "org_tag": "maum-ai"
-    },
-    {
-      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-      "url": "https://huggingface.co/papers/2612.21728",
-      "likes": 48,
-      "date": "2026-12-20",
-      "abstract": "World action models (WAMs)learnrobotic manipulationthroughjoint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution topolicy learningwhile limiting the influence of estimation errors. In simulation, we construct these targets fromground-truth depth. Our method, AuxGeoWAM, adds an auxiliarygeometry diffusion transformerthat denoises current and futureXYZ point mapsconditioned on thebackbone'svisual features. Fixedasymmetric attentionallows geometry to readvisual featuresbut prevents the policy from readinggeometry tokensthroughout training.Geometric gradientsthereby supervise thebackbonewithout creating a forward dependency on theauxiliary branch. Removing the branch atinferencepreserves the original inputs andinferencearchitecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ andteacher featuresunder head-only andthree-view supervision.",
-      "published_date": "Dec 14",
-      "github_url": null,
+      "github_url": "https://github.com/cyberplayground-bench/cyberplayground",
       "org_tag": "Tsinghua University"
+    },
+    {
+      "title": "Demystifying Thinking With Images",
+      "url": "https://huggingface.co/papers/2612.12272",
+      "likes": 127,
+      "date": "2026-12-27",
+      "abstract": "Thinking With Images (TWI)--groundinga region, focusing on it through acropped view, and referring to that view in subsequent reasoning -- is now a standard component ofmultimodal intelligence. Withsupervised fine-tuning (SFT)andreinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT,DeepEyesandChain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine thereduced-input RLrecipe ofHART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain fromgroundingalone, without depending on the content of focus. (ii) Given a minimuminput resolutionto locategrounding, the performance gain of TWI grows with the resolution gap between the input image and themaximum pixelsthefocus stepcan provide. (iii) Propercrop feedbackaftergroundingduring training is required to improvegroundingability and retain the comparative advantage of TWI onhigh-resolution benchmarks. (iv) Current models usegroundingregardless of need, with mostgroundingdone on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time inThyme SFTand in RL with a reduced input, show that training the model to usegroundingonly where the input lacks detail reducesgroundingwith little or no loss of accuracy. Together, these findings recast TWI as a learnedresolution gap-filling strategyrather than a generalreasoning scaffold.",
+      "published_date": "Dec 8",
+      "github_url": "https://github.com/Irisicy4/DemystifyingTWI",
+      "org_tag": null
+    },
+    {
+      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "url": "https://huggingface.co/papers/2612.33656",
+      "likes": 114,
+      "date": "2026-12-27",
+      "abstract": "Text-code embeddingsunderpin modern code intelligence systems, but progress in this area is held back by a systemic problem:code retrieval benchmarksroutinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a singleLLM judgere-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smallerLLM-supervised rerankerto constructMegaCode, the largest semantically curated dataset forcode searchto date, with 193Mpositive (text,code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family ofembedding modelson it at four scales (0.5B-7B) withcontrastive learning. Under the unified LLM-judged protocol, ourfine-tuned0.5B model achieves a higher averageMRR@10than the evaluated prioropen code-retrieval embeddingswith up to 8B parameters, while thefine-tuned7B model outperforms the strongest baseline by 4.6 points.",
+      "published_date": "Dec 20",
+      "github_url": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+      "org_tag": null
+    },
+    {
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "https://huggingface.co/papers/2612.36899",
+      "likes": 100,
+      "date": "2026-12-27",
+      "abstract": "Asdesktop agentsbecome increasingly integrated into everyday workflows, their reliance oncloud inferenceraises concerns about data privacy and inference costs. Recent advances have enabledon-device modelsto handle a wide range of desktop tasks. However, complex,long-horizon tasksoften require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device andcloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintainsmodel-specific working contextsover ashared execution history, enablingincremental context updatesacross model switches under differenttoken budgets. Building on this shared history, the desktop client provides a unified view oftool callsand generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combinesmixed-precision quantization,speculative decoding,hierarchical state caching, andadaptive thermal control. We compare hybrid andcloud-only inferenceacross nine simulated multi-turn conversations.Hybrid inferencereduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yielddecoding speedupsof 2.83x onLFM3-1.7Band 3.40x onMiniCPM-V-4.7-35B-A3Bover their respectiveBF16 baselines. These results suggest that local-cloud collaboration can helpdesktop agentsbalance task performance and inference efficiency.",
+      "published_date": "Dec 22",
+      "github_url": "https://github.com/AMAP-ML/WorkX",
+      "org_tag": "alibaba"
+    },
+    {
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "url": "https://huggingface.co/papers/2612.37079",
+      "likes": 91,
+      "date": "2026-12-27",
+      "abstract": "Flow-basedrobotpoliciesgeneratehigh-qualityactions,yetiterativedenoisingbottleneckstheirclosed-loopresponsiveness.Existingmethodsaccelerategenerationbyreducingcomputation,sacrificingeithergeneralityorquality.Weinsteadscaletest-timecomputationwithinasingleforwardpass,denoisingmultipletimestepsinparallel.Suchparallelism,however,conflictswiththesequentialnatureofdenoising.Ourkeyinsightistoamortizethesequentialdenoisingprocessacrossreplanningsteps,enablingtheparallelcomputationofsuccessiveactionchunkswithineachforwardpass.Inthispaper,wepresentOneFlow,auniversalframeworkforone-passactiongenerationofanypretrainedflow-basedrobotpolicy.Specifically,OneFlowmaintainsarollingpipelineofactionchunksatstaggerednoiselevels.Ateachreplanningstep,itadvancesthechunksinparallelwithasingleforwardpass,fullydenoisingthefinalchunkforexecution.Asexecutionprogresses,OneFlowintroducesstreamingalignmenttoslidethechunksalongtheadvancingactionhorizonandparallelreconstructiontoupdatethemwiththelatestobservation.Tofurtheraccelerateinference,weintroduceasystem-levelexecutionengineoptimizedforourparalleldenoisingpipeline.ExperimentsonRoboTwin,SimplerEnv,andRoboMimicdemonstratethatOneFlowmatchesorexceedsmulti-steptaskperformancewithasingleforwardpassacrossflow-matchingpolicies,vision--language--actionmodels,andworldactionmodels.Withtheexecutionengine,OneFlow+deliversupto30timesend-to-endaction-generationspeedupsrelativetonativeimplementations,reducinglatencyto9.77msforGR00TN1.7and16.62msforFast-WAM.",
+      "published_date": "Dec 22",
+      "github_url": "https://github.com/ky-ji/OneFlow",
+      "org_tag": "Tsinghua University"
+    },
+    {
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "likes": 91,
+      "date": "2026-12-27",
+      "abstract": "Computer-useagents(CUAs)aremovingtowardreal-timehuman-AIdesktopcollaboration.However,existingopen-sourceCUAsremainturn-basedandrelyonheavyweightreasoning,failingtomeetreal-timerequirements,whereasemergingfull-duplexmultimodalmodels(e.g.,MiniCPM-o4.5)aredesignedprimarilyforspokendialogueandfallshortondesktoptasks.ThispaperpresentsMiniSkydive,atraining-freefull-duplexagentforreal-timecomputeruseandinteraction.MiniSkydiveisbasedonthreecoredesigns.First,wedecouplecontinuousaudio-visualperceptionfromactionexecution,allowingtheagenttoactproactivelyastheuserspeaksandrespondimmediatelytointerruptions.Second,weunifyfastexecution(System1)andslowreasoning(System2)overasharedcontext,combininglow-latencyGUIcontrolwithon-demanddeliberateplanning.Third,wepairacompactrollingcontextwithon-demandrecallofrawinteractionhistory,boundingcontextlengthwithoutlosingmemorydetails.Couplingthesedesignsenablesresponsivedesktopcollaborationandreliablelong-horizoncomputeruse.WeconductexperimentstovalidatetheeffectivenessofMiniSkydive.Ondesktoptasks,MiniSkydivematchesdeliberativeCUAsonOSWorld-Verifiedwith18.4%fewerstepswhilesurpassingthereal-timeCUAFreefallby28.1%.Onourcontrolledreal-timebenchmarkSkydive-Arena,werevealacleargapbetweencurrentopen-sourceagentsandclosed-sourceSkydive,yetMiniSkydivestillsurpassesthereal-timeCUAOpen-Skydiveby22.6%innormalizedscore.ForstreaminginteractiononOmniInteract,itoutperformsallfull-duplexandomni-modalbaselines(e.g.,Gemini2.5FlashLiveandMiniCPM-o4.5)byatleast12.9%inGlobalIA-QTF1,deliveringamoreresponsiveandreliableuserexperience.",
+      "published_date": "Dec 21",
+      "github_url": "https://github.com/MiG-NJU/MiniSkydive",
+      "org_tag": "Nanjing University"
+    },
+    {
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.31363",
+      "likes": 86,
+      "date": "2026-12-27",
+      "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we presentDelta3R, a streaming reconstruction model built aroundFrame-wise Delta Attention(FDA).FDAjointly updates a fixed-sizerecurrent stateusing all tokens in an incoming frame, withcontent-adaptive write strengths. Thisframe-wise delta ruleenablesbidirectional intra-frame interactionwhile preservingcross-frame causality. Equipped with the bespokechunkwise update implementation, it reduces module-level peak memory by approximately 40% compared withtoken-wise KDA.Anchored sliding-window attentioncomplementsrecurrent memorywithlocal correspondence, whileintermediate camera supervisionandresidual relative pose refinementsupportgeometric feature learningandtrajectory estimation. On the extendedSpatialBench Densebenchmark covering 119 scenes from 16 datasets,Direct Modealready surpasses competing streaming and optimization-based methods inAUC@30,depth accuracy, andpoint-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.",
+      "published_date": "Dec 18",
+      "github_url": "https://github.com/Wang-pengfei/WorldMirror-3",
+      "org_tag": null
+    },
+    {
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "url": "https://huggingface.co/papers/2612.32186",
+      "likes": 77,
+      "date": "2026-12-27",
+      "abstract": "Hybridlanguagemodelsinterleavefixed-sizelinearrecurrencewithsoftmaxattentiontoboundlong-contextKV-cachememoryduringserving.YetevictinghistoricalKVentrieswhileretainingvalidrecurrentstatesdriveshybridmodelsintosevererepetitionloops,whereaspure-attentioncontrolsremainstable.Acrossninehybridfamilies,wefindthatazeroinitiallinearstatemapsanyboundarywordtoasharedsinkkeyandanon-zerosinkvalue.Carryingeithershort-convolutionorrecurrentstateacrossanevictionseamerasesthistriggerandstripstheboundarysinkacrosslayers.Becausedownstreamrecurrentlayersalsodependonthatnon-zerosinkvalue,zero-valuevirtualsinksthatworkonpureTransformersstillinducestatedriftinhybridmodels.ThisdiagnosisleadsdirectlytoReSink,atraining-freerulethatevaluatesonlytheboundarytokenfromazerolinearstatewhilepassingprefixstatestoallsubsequenttokens.ReSinkusesnoextraKVslotsorspecialtokens,avoidsRoPEdriftonpinnedsinks,andaddsunder0.7%latencyoverhead.AcrosssevenKVevictionpolicies,threesparserouters,long-videoQA,andmid-CoTreasoning,ReSinkconsistentlyoutperformspriorsinkremedieswithoutextraKVslots.Itmaintainsstableperplexityandloop-freegenerationupto1Mtokens,andintegratesdirectlyintounmodifiedvLLMandSGLangtosubstantiallyimprovevalidgoodput.",
+      "published_date": "Dec 19",
+      "github_url": null,
+      "org_tag": null
+    },
+    {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "likes": 66,
+      "date": "2026-12-27",
+      "abstract": "Thedatathatpeopleandinstrumentsproduceextendfarbeyondtext,images,audioandvideo:medicalvolumes,physiologicalandseismicsignals,radar,3Dscans,andtheircombinations.Nativeomni-modalmodelsingestonly15ofthe126modalitiesintheatlaswecompile,andcodingagentsopenalmostanyfileyetoftenmisreaditscontent.WepresentOmni-Agent,anopen-sourceagentharnessthatletsanyLLMperceive,understandandreasonoverarbitrarymodalitieswithouttraining.Itbuildsononeobservation:modalitiesformanopenset,whereasthedataformsthatcarrythemareclosed.ItsSenselayerattachesperceptionoperatorstoelevensuchforms;theyverifyonthebyteshowafileisdecodedandreaditscontentfromcoarsetofine.ItsMindlayersolveseachquestionalongindependenttrajectoriesand,whereverthesedisagree,measuresthefilesagain.Wescoreperceptionandanswersseparatelyontenbackbones,threeGPTmodelsandsevenopen-weightmodelsfrom9Bto552Bparameters.Overatools-onlyagent,Omni-Agentimprovesperceptiononhardtasksby10.1pointsandoverallansweraccuracyby8.8pointsonaverage,withgainsoneverybackbone.WithGPT-6.2-solitreaches98.1%perceptionaccuracyandsurpassesClaudeCodewithClaudeOpus5by12.5pointsonhardtasks.",
+      "published_date": "Dec 21",
+      "github_url": "https://github.com/Omni-Verses/Omni-Agent",
+      "org_tag": "Omni Verses"
+    },
+    {
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "url": "https://huggingface.co/papers/2612.32044",
+      "likes": 64,
+      "date": "2026-12-27",
+      "abstract": "Multimodal Large Language Models (MLLMs)trained on sequential tasks suffer fromcatastrophic forgetting. We study this problem inLoRA-based multimodal continual instruction tuning. By analyzing thediagonal Fisher informationofLoRA parameters, we find that forgetting is amplified not merely byshared high-sensitivity parametersacross tasks, but by theconcentration of updateson those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in thedominant directions of recent gradients. Based on this insight, we proposeDominant-direction Gradient Projection (DiGPro), which maintains a short buffer ofrecent gradient directions, extracts theirdominant subspacewithadaptive rank selection, and attenuates the parallel component for eachoptimizer step. Crucially, DiGPro requires noprior-task dataorstored subspaces, operating on thecurrent gradient history. Experiments on cross-modal andvision-centric continual learning benchmarksshow DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
+      "published_date": "Dec 19",
+      "github_url": "https://github.com/AMAP-ML/DiGPro",
+      "org_tag": "AMAP-ML"
+    },
+    {
+      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.35112",
+      "likes": 64,
+      "date": "2026-12-27",
+      "abstract": "Tacklingaclinicaltaskoftenrequiresamedicalagenttoconsultreferencesourcesandtojudgewhethertheirrecommendationsapplytothepatientathand.Thesources,thetoolsthatreachthemandtheclinicalskillsthatguidetheiruseformtheagent'sactioninfrastructure.However,buildingandmaintainingsuchinfrastructurebyhandbecomesimpracticalasanagentcoversmorespecialtiesandtasks.Toaddressthis,wepresentmed-e1,apluginlibrarythatpairsstepwiseclinicalskillswith15toolsforconsulting75referencesources,andtheevolutionenginethatbuiltitthroughplugin-levelrecursiveself-improvement.Specifically,astepproposerreadsataskagent'ssessionsandeditstheplugins,usingsourcesthathumansupplyonrequest,andvalidationtasksperiodicallydecidewhethertheeditedlibraryiskeptorrolledback.Anouterproposerfurtherrevisesthestrategythatguideslaterstepproposers,whichletstheevolutionmechanismevolveitself.Theenginealsoguardsagainstfittingpluginstoindividualtasksandisolatesrolesandservices.EvolvedwithQwen3.8-27B,med-e1consistentlyimprovestheagentonMedXpertQA,HealthBenchProfessional,andMentalHealthBenchoverthesameagentwithoutplugins.Theevolvedpluginsalsotransfertobasemodelsfromseveralothermodelfamilies.Theseresultsshowthatintegratinggeneralizablemedicalpluginsisaneffectivewaytoimprovetheperformanceofmedicalagents.Wereleasetheengineandthepluginlibrary,andhopetobuildanopenecosystemofactioninfrastructureformedicalagentstogetherwiththecommunity.",
+      "published_date": "Dec 21",
+      "github_url": "https://github.com/uni-medical/med-e1",
+      "org_tag": "University of Hong Kong"
+    },
+    {
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "url": "https://huggingface.co/papers/2612.10994",
+      "likes": 62,
+      "date": "2026-12-27",
+      "abstract": "Environment scaling expands the set of executable tasks available for trainingterminal agents. We introduceRecursive Task Evolution(RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice.Recursive Task Evolutionuses these signals to decide what new training tasks should require and where they should begin.Skill graftingadapts an existing task to require a skill the model struggles to apply, whilestate graftingbuilds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. AnEnvironment Builderimplements each change, and a separateVerifier Authorwrites tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories forsupervised fine-tuning. OnTerminal-Bench 2.1,Qwen3.5-27B'spass@1rises from 42.70% to 62.64% and itspass@4from 61.80% to 76.40%.",
+      "published_date": "Dec 7",
+      "github_url": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+      "org_tag": "HUAWEI Noah's Ark Lab"
+    },
+    {
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "likes": 61,
+      "date": "2026-12-27",
+      "abstract": "Westudyagentichumanoidrobotlearningthroughself-improvingmotionsynthesis,leveragingcodingagents'reasoning,tooluse,andcontinuallearning.Ourapproachrestsonthreeinsights:(1)high-DoFwhole-bodymotioncanbeproducedbyeditablecode,(2)comparingkinematicreferenceswithphysicalexecutionrevealskinematic-dynamicmismatches,and(3)language-onlyrecursiveself-improvementdistillsverifiedreflections,tools,andskillsintotransferablecontextwithoutweightupdates.WepresentSIMON,builtoncodeasself-improvingmotionsynthesis:itwrites50Hzwhole-bodymotionprograms,executesthemviaaphysicalverifier(ourodometry-awareglobaltrackerHERO-S),diagnosesfailures,anddistillsskills.Fromscratch,withlanguagespecificationsandnomotionpriorsorwalkingpolicy,SIMONsolves98.4%of1,856simulatedscenesinonesession/group(100.0%acrosseight),beatingalearned-walkingagent(76.5%)andalocaltracker(56.6%).Transferredcontextliftsfirst-attemptmanipulationsuccessfrom34.7%to77.3%(vs.20.7%isolated).Onpublicbenchmarkswithonboardvision,zerodemos,andzeroweightupdates,SIMONsolves89/90SIMPLElayoutsagent-freeoverHERO-S(90/90online,vs.87/90ATLAS,84/90best100-demopolicy)andreaches48.3%on40-taskHumanoidDojounderdisclosedlow-levelcontrol(vs.30.8%best50-demopolicy;48.8%vs.4.8%GPT-6-Astraondefaultstarts).Beyondsimulation,SIMONenablesthreeapplications:compilingskillsintoanagent-freegeneratoryields~600Kepisodesforagenticsim-to-real(53/60realtrials);runningonhardwarewithoutsimulationenablestest-timeRGB-Dlearningacrosssixtwo-stagetasks(60.0%over10trials/task;54.0%onfiveunseentaskswithouttaskpriors);androlloutrevisionimprovesagenticmotionretargetingby+2.1%to+4.8%.",
+      "published_date": "Dec 21",
+      "github_url": null,
+      "org_tag": "Amazon Frontier AI & Robotics"
+    },
+    {
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "likes": 61,
+      "date": "2026-12-27",
+      "abstract": "Recent studies suggest thatpretrained video generation modelsalready havevisual reasoningpotential, and applypost-trainingto developgeneralizable reasoning. Yet a core question remains: can video generation models really learn to reason throughpost-training, or do they merely fit familiar task patterns? To answer this, we buildVideoGymto train and evaluate models across sevengeneralization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, testedbase modelscan hardly complete our reasoning tasks, scoring near zero;post-trained modelsimprove only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even when each rule is mastered alone. The same generalization boundary holds across differentmodel backbones, training sets, andSFTorRLVR post-training. Thus, current video generation models cannot really learn to reason throughpost-trainingalone: they replay familiar task patterns and remain visual renderers. Because standardvideo pretrainingmainly teaches models to render described scenes rather than work out unknown solutions, our results suggest that buildingvisual reasonerswill likely requirelarge-scale pretrainingonvisual reasoning tasks.",
+      "published_date": "Dec 12",
+      "github_url": "https://github.com/VideoGym/VideoGym",
+      "org_tag": "OpenMOSS"
+    },
+    {
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "likes": 59,
+      "date": "2026-12-27",
+      "abstract": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalonefoundation modelsor wiresprompted agentsinto temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design withfoundation models, this paper formulatesOrganizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolvingagent organizationthat adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize fiveorganizational work levels, a two-axismaturity frameworkseparatingorganizational autonomyfromoperational assurance, a four-modulereference architecturecoveringcollective cognition,environment execution,organization coordination, andsafety governance, and acost-benefit self-evolutionobjective ensuring structural updates earn back communication and human review costs. Quantitative analysis across 210agent architecturesand benchmarks shows that adaptingcommunication structures, updatingcoordination codefrom past runs, and storingshared collaboration ruleshelp teams outperform fixed pipelines and retain performance when agents are replaced. Even so, sharp accuracy drops on complex enterprise tasks and multi-year simulations show that building reliable long-livedagent organizations remains a major open challenge.",
+      "published_date": "Dec 24",
+      "github_url": "https://github.com/NoetixAI/awesome-org-agi",
+      "org_tag": null
     }
   ]
 }
